@@ -1,0 +1,4 @@
+In this project, the aim is to develop a platform for Rapid Prototyping in Industrial Automation and Robotics.Rapid prototyping finds a wide range in various segments of the market on basis of different kinds of applications. The market can be broadly classified into various categories based on the application developed. For our project, the market can be divided into three segments i.e Beginners, Intermediate and Advanced. The objective is to develop a platform for the Intermediate segment. 
+Based on the market segment selected the platform is classified into four configurations as follows:
+1. Board along with processor 
+2. Board without processor with  
