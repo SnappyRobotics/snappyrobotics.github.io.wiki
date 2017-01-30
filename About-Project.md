@@ -5,7 +5,6 @@ The project is divided into parts as User Interface, Software and Hardware. The 
 Based on the market segment selected the platform is classified into four configurations as follows:  
 
 1. Board along with processor: In this configuration the board has its own processor and operating system such that multiple programs can be written through a keyboard and executed at same point of time. The software can be installed on the board. The hardware is connected to the board and it can be directly configured in the software as per the required function to be performed. The functioning of the hardware connected can be monitored in the UI.
-Example : Raspberr
 
 2. Board without processor + PC: In this configuration the board is connected to PC. As in previous case the software cannot be installed on the board nor program can be written directly. Hence the software is installed on PC and based on the function required the programming is done. The code is checked for errors and dumped in the board. The working of the hardware is tracked through the UI.
 
