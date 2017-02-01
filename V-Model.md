@@ -1,13 +1,18 @@
 ***Requirements:***This acts as a input to V-model.The requirement list is as follows:-
 - Real-time support
 - Use modular design
+- It should be able to control up-to 3 dof and above  
 - Removal of Unwanted heat from the system
 - Robust
+- It should have 24x7 web Customer support
 - Cost-effective products to be delivered to end users	
 - Meeting diverse need of end user	
-- Escalating performance	
+- Escalating performance
+- It should use 64 bit processor
+- It should have software support up-to 15 years  	
 - Lowering system development cost	
 - Lowering bill-of-materials cost through increased design integration	
+- It should have repair support up-to 5 years  
 - Supporting long product life-cycles	
 - Reduced Time to Serviceability		
 - Reduced Time to Feature Agility		
@@ -64,5 +69,5 @@ The use of established mathematical models, simulations, algorithms, or principl
 
 ***Software Requirement Analysis***
 One part of software is in the main system and other part in the Toradex board.
-With the help of certain algorithms and procedure it is checked whether requirements are satisfied.
+With the help of algorithms and procedure it is checked whether requirements are satisfied.
 
