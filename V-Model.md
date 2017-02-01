@@ -26,7 +26,7 @@
 
 ***Requirement Analysis:***  
 The use of technical or mathematical models, simulations, algorithms, or scientific principles and procedures to determine whether a built product meets its specified requirements.This comes under system level
-This is first step in the verification process, the requirements of the system are collected by analyzing the needs of the users. This phase is concerned with establishing what the ideal system has to perform.Usually, the users are interviewed and a document called the user requirements document is generated.This document will typically describe the system's functional, interface, performance, data, security, etc. requirements as expected by the user.This document would serve as the guideline for the system designers in the system design phase. The means through which information is collected are interviews, questionnaires, observation.
+This is first step in the verification process, the requirements of the system are collected by analyzing the needs of the users. This phase is concerned with establishing what the ideal system has to perform.Here, the users are interviewed and a document called the user requirements document is generated which is stated above.This document will typically describe the system's functional, interface, performance, data, security, etc. requirements as expected by the user.This document would serve as the guideline for the system designers in the system design phase. The means through which information is collected are interviews, questionnaires, observation.
 Each of the requirements in list is verified from built product to ensure complete satisfaction of customer
 
 ***System design***  
