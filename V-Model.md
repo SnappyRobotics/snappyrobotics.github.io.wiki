@@ -77,3 +77,83 @@ The use of established mathematical models, simulations, algorithms, or principl
 One part of software is in the main system and other part in the Toradex board.
 With the help of algorithms and procedure it is checked whether requirements are satisfied.
 
+***Mechanical Module Design***
+It is a design approach that subdivides a mechanical system into smaller parts called modules that can be independently created and then used in different systems.The basic idea of modular design is to organize mechanical device as a set of distinct components that can be developed independently and then plugged together.
+Module Design for body enclosure are 
+    
+**Revision 1**  
+
+![base_compl-1](https://cloud.githubusercontent.com/assets/16568687/20206254/0c321558-a805-11e6-9a80-2b3ac9649b58.jpg)  
+
+**Revision 2** 
+ 
+<img src="https://cloud.githubusercontent.com/assets/3451708/20635316/a73a57d6-b381-11e6-91fd-b46f45b24a3e.png" style='height:15cm!important'></img>  
+
+Module Design for touch screen stand is  
+   
+<img src="https://cloud.githubusercontent.com/assets/3451708/20635317/a7416ea4-b381-11e6-84c1-2c4eb999454f.png" style='height:15cm!important'></img>
+
+
+
+***Electrical Module Design***  
+It is a design approach that subdivides a electrical system into smaller parts called modules that can be independently created and then used in different systems.The basic idea of modular design is to organize electrical device as a set of distinct components that can be developed independently and then plugged together.
+Module Design for GPIO Module    
+
+**Revision 1**
+
+![imageedit_13_2531379308](https://cloud.githubusercontent.com/assets/3451708/20627489/576ab470-b346-11e6-80aa-1d195eff8fcd.jpg)  
+
+**Revision 2**
+
+<img src="https://cloud.githubusercontent.com/assets/3451708/20627234/ba8316bc-b344-11e6-99c2-51392b934bb1.png" style='height:8cm!important'></img>  
+
+
+
+***Software Module Design***  
+
+
+
+
+***Mechanical Component Design***
+Each component is broken down to describe in detail exactly how it will perform its piece of processing.
+
+**Component Design for Base**
+
+![base](https://cloud.githubusercontent.com/assets/21156843/20633738/be5296f2-b36f-11e6-8562-21877f766e3d.PNG)  
+
+**Component Design for Bush** 
+   
+![bush1](https://cloud.githubusercontent.com/assets/21156843/20633739/be53b6a4-b36f-11e6-8c57-04e6a3433ba6.PNG)
+
+**Component Design for Covering**   
+
+![covering1](https://cloud.githubusercontent.com/assets/21156843/20633740/be566d7c-b36f-11e6-871c-7610a6076933.PNG)  
+
+**Component Design for C clamp**   
+
+![dcclamp1](https://cloud.githubusercontent.com/assets/21156843/20633741/be59111c-b36f-11e6-8920-b623c2bd27c1.PNG)
+
+
+
+
+***Electrical Component Design***    
+Each component is broken down to describe in detail exactly how it will perform its piece of processing.  
+
+**Component Design for Motor** 
+
+![dc_gear_motor1](https://cloud.githubusercontent.com/assets/21156843/20633743/be5d2aae-b36f-11e6-9798-7ffa6a45ef0e.PNG)  
+
+**Component Design for Ultrasonic sensor**  
+
+![ultrasonic 1 1](https://cloud.githubusercontent.com/assets/21156843/20633745/be88238a-b36f-11e6-966c-1537e1de72bd.JPG)
+ 
+**Component Design for Limit Switch**  
+
+![limit switch1](https://cloud.githubusercontent.com/assets/21156843/20633744/be8726d8-b36f-11e6-8a7e-be31c101415c.PNG)
+
+**Component Design for Line sensor**  
+
+![zumo reflectance sensor array1](https://cloud.githubusercontent.com/assets/21156843/20633746/be8eb59c-b36f-11e6-95e9-68d5593fc459.PNG)
+
+
+
