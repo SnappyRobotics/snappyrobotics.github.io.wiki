@@ -1,18 +1,14 @@
 ***Requirements:***This acts as a input to V-model.The requirement list is as follows:-
 - Real-time support
 - Use modular design
-- It should be able to control up-to 3 dof and above  
 - Removal of Unwanted heat from the system
 - Robust
-- It should have 24x7 web Customer support
 - Cost-effective products to be delivered to end users	
 - Meeting diverse need of end user	
 - Escalating performance
-- It should use 64 bit processor
 - It should have software support up-to 15 years  	
 - Lowering system development cost	
 - Lowering bill-of-materials cost through increased design integration	
-- It should have repair support up-to 5 years  
 - Supporting long product life-cycles	
 - Reduced Time to Serviceability		
 - Reduced Time to Feature Agility		
@@ -28,6 +24,16 @@
 - Lower cost through reuse of software	
 - Lower cost through IP across product lines	
 - Fast and Easy Updates
+
+***Specifications***  
+- It should be able to control up-to 3 dof and above  
+- System development cost should be between Rs.10,000 to 50,000/-
+- It should communicate at the speed between 1-2 GHz
+- It should operate at temperature between -16 to 60°C
+- It should have 24x7 web Customer support  
+- It should use 64 bit processor
+- It should have repair support up-to 5 years 
+
 
 ***Requirement Analysis:***  
 The use of technical or mathematical models, simulations, algorithms, or scientific principles and procedures to determine whether a built product meets its specified requirements.This comes under system level
