@@ -5,4 +5,4 @@ The nodes are created for Differential drive, Omni drive, Synchronous drive and 
 - Synchronous drive: The code is written such that the functioning of the motors as per input given like forward,backward, left and right should be done correctly.
 - Mapping: The code is written such that the voltage reading acquired is converted as per the scale fixed to get the exact data.
 
-Later this nodes can be used in our further programming part whenever needed.
+This nodes are used to create a window through GUI where all these nodes will be displayed
