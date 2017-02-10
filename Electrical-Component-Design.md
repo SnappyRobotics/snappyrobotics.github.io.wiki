@@ -19,7 +19,7 @@ A temperature sensor measures the hotness or coolness of an object. The sensorâ€
 - Controller: The controller can be a microprocessor or a micro-controller.
 - Motor Driver IC: They are basically current amplifiers which accept the low current signal from the controller and convert it into a high current signal which helps to drive the motor.
 - Motor: It is electric or mechanic device that can creates a motion.
-- Power Supply Unit: Provides the required power to the motor drive.
+- Power Supply Unit: Provides the required power to the motor drive.  
 It works on the concept of H-bridge. H-bridge is a circuit which allows the voltage to be flown in either direction. As you know voltage need to change its direction for being able to rotate the motor in clockwise or anticlockwise direction, Hence H-bridge IC are ideal for driving a DC motor.In a single chip there are two h-Bridge circuit inside the IC which can rotate two dc motor independently. Due its size it is very much used in robotic application for controlling DC motors.
 
 **Toradex board:**The Apalis T30 is a small form-factor Computer on Module based on the NVIDIAÂ© Tegra 3 SoC. CPU offers an operational frequency up to 1.4 GHz. The module offers high performance and advanced graphic capabilities at optimal power consumption. The module also exposes wide range of high-speed and advanced interfaces. The integrated NVIDIA Graphics enables visually rich, smooth and fast user interfaces.The Apalis T30 targets a wide range of applications: Robotics,Medical Devices, Navigation, HMIs, Entertainment System, Gaming and many more.
