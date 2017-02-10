@@ -1,10 +1,10 @@
 ***Electrical Component Design:***Each electrical component is broken down to describe in detail exactly how it will perform its piece of processing.
 
-**IR Sensors:** An IR sensor can measure the heat of an object as well as detects the motion.The main components used in ir sensor are
+**IR Sensors:** An IR sensor can measure the heat of an object as well as detects the motion.The main components used in ir sensor are  
 IR LED: Infra-Red radiation is invisible to the human eye so the LED is used to detect these radiations
-Photo-diode: A photo-diode is a type of diode which detects light.
-IC Op-Amp: We use it to compare two voltages, one is fixed and the other varies with an environmental parameter. If the parameter controlled voltage is higher than the fixed the voltage, then the IC should give one output, and if it is lower than the fixed voltage, then it should give another output. This makes our sensor digital.
-Variable Resistor: It is used to calibrate the IR sensor according to the environment. 
+Photo-diode: A photo-diode is a type of diode which detects light.  
+IC Op-Amp: We use it to compare two voltages, one is fixed and the other varies with an environmental parameter. If the parameter controlled voltage is higher than the fixed the voltage, then the IC should give one output, and if it is lower than the fixed voltage, then it should give another output. This makes our sensor digital.  
+Variable Resistor: It is used to calibrate the IR sensor according to the environment.   
 When IR LED emissions become incident on the photodiode, the photodiode’s resistance comes down to a finite value.If the voltage developed across the resistor is greater than the threshold set by us, the output of the IC will be high, else it will be low. When the emissions are absorbed by a black surface, the resistance of the photodiode becomes very high due to no incidence of IR emissions on it, and the output remains low. It is indicated with the help of LED.
 
 **Colour Sensor:**The components used in this are attiny85, RGB led, LDR(Light Dependent Resistor), resistor, pcb.
