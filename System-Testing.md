@@ -1,6 +1,6 @@
-##**System Testing** 
+## **System Testing** 
 
-***Installation Testing:***The board works perfectly fine with  Windows, Linux operating system. 
+***Installation Testing:*** The board works perfectly fine with  Windows, Linux operating system. 
   
 ***Functionality Testing:***   
 Casing: tested by subjecting it to various environments and it was able to protect the carrier board and Toradex T30.       
@@ -12,7 +12,7 @@ Software: It was able to run on Windows, Linux operating systems and was able to
 
 ***Performance Testing:*** The product was able to perform under different environmental conditions as casing was protecting the entire system and proper heat was dissipated, maintaining the boards temperature as required by the heat sink.
 
-***Reliability Testing:***When product was  continuously used for longer period of time there was no harm for device such as failures.  
+***Reliability Testing:*** When product was  continuously used for longer period of time there was no harm for device such as failures.  
 
 
 
