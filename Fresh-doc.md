@@ -13,7 +13,12 @@ The core system includes Toradex Carrier board and Apalis T30 IT,the latter bein
 
 # Introduction
 ## Rapid prototyping
-Electronics does not traditionally come under the remit of design engineers – the complexities of electronics design being a step too far for most mechanical or even electrical designers. However, electronics is becoming more accessible. The rise and rise of development boards like Raspberry Pi and Arduino,Toradex originally aimed at students and hobbyists, has resulted in new doors being opened for engineers wanting a fast and effective way of prototyping or building low volume systems.
+Rapid prototyping is a group of techniques used to quickly Prototype a hardware and make it working,
+***
+
+
+
+ Electronics does not traditionally come under the remit of design engineers – the complexities of electronics design being a step too far for most mechanical or even electrical designers. However, electronics is becoming more accessible. The rise and rise of development boards like Raspberry Pi and Arduino,Toradex originally aimed at students and hobbyists, has resulted in new doors being opened for engineers wanting a fast and effective way of prototyping or building low volume systems.
  
 
 
@@ -39,3 +44,6 @@ Electronics does not traditionally come under the remit of design engineers – 
 #
 #
 #
+***
+
+***
