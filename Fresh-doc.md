@@ -34,9 +34,9 @@ Rapid prototyping has become a mainstream application in major manufacturing ind
  1) Casing material should be shock proof
  1) Casing should be strong and efficient
  1) Casing should be durable
- 1) Material used for casing should be rigid 	
- 1) Material used for casing should be light weight 	
- 1) Material used for casing should be low cost 	
+ 1) Casing material should be rigid 	
+ 1) Casing material should be light weight 	
+ 1) Casing material should be low cost 	
  1) Material used for casing should not affect the board
  1) Casing should have proper heat flow
  1) Heat sink should remove heat from the casing 	
@@ -62,14 +62,14 @@ Rapid prototyping has become a mainstream application in major manufacturing ind
  1) UI should be able to work properly on all the browsers
  1) Software and UI developed should be user friendly
  1) The code written should be according to the devices connected
- 1) The software should be able to interact with the board
- 1) The UI should display the components connected to the board 	
- 1) The software should run on all the operating systems 	
- 1) The software should communicate with the UI 	
- 1) The UI should display the code running on the board 	
- 1) The code written should consume less memory 	
- 1) If needed the code can be directly written on the board 	
- 1) The software should be able to communicate to the board and the UI at the same time
+ 1) Software should be able to interact with the board
+ 1) UI should display the devices connected to the board 	
+ 1) The software should run on all the OS 	
+ 1) The software should communicate with UI 	
+ 1) UI should display the code presently running on the board 	
+ 1) The written code should consume possibly less memory 	
+ 1) If required user should be able to directly write code on the board 	
+ 1) Software should be able to communicate to the board and UI simultaneously
 
 # Morphological
  - Mechanical
