@@ -28,48 +28,13 @@ The rapid prototyping techniques which are currently available in industries are
 
 # About Project
 Rapid prototyping has become a mainstream application in major manufacturing industries.The project aims at developing a platform for Rapid Prototyping in Industrial Automation and Robotics.Rapid prototyping finds a wide range in various segments of the market on basis of different kinds of applications. The market can be broadly classified into various categories based on the application developed. Here, the market can be divided into three segments i.e Beginners, Intermediate and Advanced. The objective is to develop a platform for the Intermediate segment.
+
 # Requirements
  - **Mechanical:**
- 1) Casing should not contain any sharp surfaces
- 1) Casing material should be shock proof
- 1) Casing should be strong and efficient
- 1) Casing should be durable
- 1) Casing material should be rigid 	
- 1) Casing material should be light weight 	
- 1) Casing material should be low cost 	
- 1) Material used for casing should not affect the board
- 1) Casing should have proper heat flow
- 1) Heat sink should remove heat from the casing 	
- 1) Heat sink should be light weight 	
- 1) Heat sink should be shock proof
- 1) Heat sink should not damage the board
 
  - **Electrical:**
- 1) Board should be able to supply the required voltages for I/O pins
- 1) Board should be easily fixed/removed from the casing
- 1) Board should be able to work in all environments
- 1) Board should dissipate less heat
- 1) Board should not affect the casing material
- 1) Board should be able to connect all the modules 	
- 1) Board should be able to run the installed OS 	
- 1) Board should be able to execute the dumped programs	
- 1) Board should be able to execute multiple codes 	
- 1) Board should have good processing speed
 
  - **Software:**
- 1) Software should be able to program all the devices connected to it
- 1) UI should be able to demonstrate ongoing process
- 1) UI should be able to work properly on all the browsers
- 1) Software and UI developed should be user friendly
- 1) The code written should be according to the devices connected
- 1) Software should be able to interact with the board
- 1) UI should display the devices connected to the board 	
- 1) The software should run on all the OS 	
- 1) The software should communicate with UI 	
- 1) UI should display the code presently running on the board 	
- 1) The written code should consume possibly less memory 	
- 1) If required user should be able to directly write code on the board 	
- 1) Software should be able to communicate to the board and UI simultaneously
 
 # Morphological
  - Mechanical
