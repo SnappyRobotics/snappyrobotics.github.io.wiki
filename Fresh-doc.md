@@ -29,11 +29,7 @@ The rapid prototyping techniques which are currently available in industries are
 # About Project
 Rapid prototyping has become a mainstream application in major manufacturing industries.The project aims at developing a platform for Rapid Prototyping in Industrial Automation and Robotics.Rapid prototyping finds a wide range in various segments of the market on basis of different kinds of applications. The market can be broadly classified into various categories based on the application developed. Here, the market can be divided into three segments i.e Beginners, Intermediate and Advanced. The objective is to develop a platform for the Intermediate segment.
 
-# Requirements
- - **Mechanical:**
-
- - **Electrical:**
-
+# Requirements.
  - **Software:**
 1. Should be a tool for wiring together hardware devices, APIs and
 1.  Should Provide online services as part of the Internet of Things.
@@ -47,14 +43,6 @@ Rapid prototyping has become a mainstream application in major manufacturing ind
 1.  Should program the hardware easily and rapidly.
 1.  Should be simple to understand
 
-
-
-
-
-
-
-
-
 # Morphological
  - Mechanical
  - Electrical    
@@ -66,7 +54,8 @@ Rapid prototyping has become a mainstream application in major manufacturing ind
 
 # Testing plan
 
-# Nodes
+# Nodes:
+
 
 # Results 
 
