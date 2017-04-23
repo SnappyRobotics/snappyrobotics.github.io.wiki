@@ -35,17 +35,17 @@ Rapid prototyping has become a mainstream application in major manufacturing ind
  - **Electrical:**
 
  - **Software:**
-- Should be a tool for wiring together hardware devices, APIs and
-- Should Provide online services as part of the Internet of Things.
-- Should be able provides a browser-based editor that makes it easy to wire together flows using the wide range of 
+1. Should be a tool for wiring together hardware devices, APIs and
+1.  Should Provide online services as part of the Internet of Things.
+1. Should be able provides a browser-based editor that makes it easy to wire together flows using the wide range of 
   functions.
-- Should have many built-in libraries that allows you to save useful functions, templates or flows for re-use.
-- Should Run run on all platforms.
-- Should provide a browser-based flow editor.
-- Should create JavaScript functions
-- Should program any hardware.
-- Should program the hardware easily and rapidly.
-- Should be simple to understand
+1.  Should have many built-in libraries that allows you to save useful functions, templates or flows for re-use.
+1.  Should Run run on all platforms.
+1.  Should provide a browser-based flow editor.
+1.  Should create JavaScript functions
+1.  Should program any hardware.
+1.  Should program the hardware easily and rapidly.
+1.  Should be simple to understand
 
 
 
