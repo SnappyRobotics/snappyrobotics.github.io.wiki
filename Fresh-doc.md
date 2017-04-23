@@ -56,16 +56,14 @@ Rapid prototyping has become a mainstream application in major manufacturing ind
 
 # Nodes:
 Every Node-RED app consists of nodes which are linked together to form the logical flow of your application. The nodes typically fall under input, operation or output.
-
-Generic Node-RED app
 In reality, you wouldn't have nodes with such generic names as "input" or "output". At Punch Through we have created our own nodes which are specifically designed to communicate with *Hardware*.
 
-##ROS(Robotic Operating System) & Hardware Nodes
-Publisher:Detailed info 
-Subscriber :Detailed info
-Differential Drive:Detailed info
-Quadrature encoder:Detailed info
-Differential odometery :  Detailed info
+## ROS(Robotic Operating System) & Hardware Nodes
+1. Publisher:Detailed info 
+1.  Subscriber :Detailed info
+1. Differential Drive:Detailed info
+1. Quadrature encoder:Detailed info
+1. Differential odometery :  Detailed info
 
 Each of the nodes defined above can be used in a Node-RED applications.
 
