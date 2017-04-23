@@ -35,7 +35,9 @@ Rapid prototyping has become a mainstream application in major manufacturing ind
  - **Electrical:**
 
  - **Software:**
-
+1) It should be capable enough to program any hardware.
+1) It should program the hardware easily and rapidly.
+1) 
 # Morphological
  - Mechanical
  - Electrical    
