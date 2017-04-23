@@ -1,8 +1,8 @@
 # Declaration
 
 # Abstract
-Rapid prototyping has become a mainstream application in major manufacturing industries.There is huge development taking place in rapid prototyping which has allowed it to be extended for regular manufacturing application
-Rapid prototyping in the electronics field is still an area research.Proposed is an innovative method for rapid prototyping (RP) which has found its application in the field of electronics. This report explains the idea of implementing (executing) RP in electronics with the help of customized software and Development boards which actuates a hardware.
+Rapid prototyping has become a mainstream application in major manufacturing industries.There is huge development taking place in rapid prototyping which has allowed it to be extended for regular manufacturing application.
+Rapid prototyping in the electronics field is still an area of research . Proposed is an innovative method for rapid prototyping (RP) which has found its application in the field of electronics. This report explains the idea of implementing (executing) RP in electronics with the help of customized software and Development boards which actuates a hardware.
 The core system includes Toradex carrier board and  Toradex Apalis T30 IT in which the developed operating system is installed, software that is developed is based on Nodes which are developed using Node RED 
 
 The core system includes Toradex Carrier board and Apalis T30 IT,the latter being installed with the developed operating system. The Software consists Nodes developed using node Red to configure the sensors and motors placed on the warehouse bot. The bot has 2 wheels motored and the remaining wheels have the motion through the timing belt.
@@ -46,6 +46,12 @@ Rapid prototyping has become a mainstream application in major manufacturing ind
 # Detailed Design
 
 # Testing plan
+
+# Nodes
+
+# Results 
+
+# Conclusion
 
 #
 #
