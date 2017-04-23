@@ -56,7 +56,7 @@ Rapid prototyping has become a mainstream application in major manufacturing ind
 
 # Nodes:
 Every Node-RED app consists of nodes which are linked together to form the logical flow of your application. The nodes typically fall under input, operation or output.
-In reality, you wouldn't have nodes with such generic names as "input" or "output". At Punch Through we have created our own nodes which are specifically designed to communicate with *Hardware*.
+In reality, you wouldn't have nodes with such generic names as "input" or "output". At Punch Through we have created our own nodes which are specifically designed to communicate with *ROS(Robotic Operating System) & Hardware*.
 
 ## ROS(Robotic Operating System) & Hardware Nodes
 1. Publisher:Detailed info 
