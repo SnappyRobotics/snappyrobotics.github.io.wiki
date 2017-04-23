@@ -35,9 +35,29 @@ Rapid prototyping has become a mainstream application in major manufacturing ind
  - **Electrical:**
 
  - **Software:**
-1) It should be capable enough to program any hardware.
-1) It should program the hardware easily and rapidly.
-1) 
+- Should be a tool for wiring together hardware devices, APIs and
+- Should Provide online services as part of the Internet of Things.
+- Should be able provides a browser-based editor that makes it easy to wire together flows using the wide range of 
+  functions.
+- Should have many built-in libraries that allows you to save useful functions, templates or flows for re-use.
+- Should Run run on all platforms.
+- Should program any hardware.
+- Should program the hardware easily and rapidly.
+- Should be simple to understand
+
+
+
+
+
+Node-RED provides a browser-based flow editor, which can be used to create JavaScript functions. Elements of applications can be saved or shared for re-use. The runtime is built on Node.js. The flows created in Node-RED are stored using JSON.
+
+In 2016, IBM contributed Node-RED as an open source JS Foundation project.[3]
+
+
+
+
+
+
 # Morphological
  - Mechanical
  - Electrical    
