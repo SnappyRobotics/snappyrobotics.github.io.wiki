@@ -30,6 +30,13 @@ The rapid prototyping techniques which are currently available in industries are
 Rapid prototyping has become a mainstream application in major manufacturing industries.The project aims at developing a platform for Rapid Prototyping in Industrial Automation and Robotics.Rapid prototyping finds a wide range in various segments of the market on basis of different kinds of applications. The market can be broadly classified into various categories based on the application developed. Here, the market can be divided into three segments i.e Beginners, Intermediate and Advanced. The objective is to develop a platform for the Intermediate segment.
 
 # Requirements.
+ - **Electrical**
+1. Should target a wide range of applications
+1. Should expose wide range of high-speed and advanced interfaces 
+1. Should offer high performance and advanced graphic capabilities
+1. Should support multimedia interfaces 
+1. Should be electrically pin compatible
+
  - **Software:**
 1. Should be a tool for wiring together hardware devices, APIs and
 1.  Should Provide online services as part of the Internet of Things.
