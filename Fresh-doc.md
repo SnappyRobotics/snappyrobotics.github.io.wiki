@@ -27,7 +27,8 @@ The rapid prototyping techniques which are currently available in industries are
 - 3D Printing: It is process used to create a 3D object in which layers of material are formed under control of computer to create an object.
 
 # About Project
-Rapid prototyping has become a mainstream application in major manufacturing industries.The project aims at developing a platform for Rapid Prototyping in Industrial Automation and Robotics.Rapid prototyping finds a wide range in various segments of the market on basis of different kinds of applications. The market can be broadly classified into various categories based on the application developed. Here, the market can be divided into three segments i.e Beginners, Intermediate and Advanced. The objective is to develop a platform for the Intermediate segment.
+Rapid prototyping has become a mainstream application in major manufacturing industries.The project aims at developing a platform for Rapid Prototyping in Industrial Automation and Robotics.Rapid prototyping finds a wide range in various segments of the market on basis of different kinds of applications. The market has been broadly classified into various categories based on the application developed. Here, the market can be divided into three segments i.e Beginners, Intermediate and Advanced. The objective is to develop a platform for the Intermediate segment.This project is about developing a Rapid Prototyping device that will help you to rapidly prototype any device one wish to, The whole Project is built on a graphical programming platform called Node Red.
+As an application to implement the project Tank bot is built which will prove that system's software side can be rapidly prototyped.
 
 # Requirements.
  - **Electrical**
@@ -52,8 +53,28 @@ Rapid prototyping has become a mainstream application in major manufacturing ind
 
 # Morphological
  - Mechanical
- - Electrical    
+
+|NAME|OPTION 1|OPTION 2|OPTION 3|
+|----|--------|--------|--------|
+|Casing Material|Aluminium|Acrylic|Wood|
+|Heat sink material|Aluminium|Copper|Graphite Foam|
+
+ - Electrical   
+
+|NAME|OPTION 1|OPTION 2|OPTION 3|
+|----|--------|--------|--------|
+|Carrier board|Toradex|Advantech MIC-3961|Abaco CPCI-100A|
+|Computer On Module|Apalis T30 IT|SMARC|Rabbit| 
+
  - Software
+
+|NAME|OPTION 1|OPTION 2|OPTION 3|
+|----|--------|--------|--------|
+|Programming language|C++|Javascript|Python|
+|Angular-Material|Angular|BootStrap|
+|Task runner for development|gulp js|Grunt|npm|
+|Client-side development|Yeoman|Slush|Assemble|
+|Programming Packages|Node Red|Johnny Five|Blockly|
 
 # Pugh Matrix & Design Selected
 
