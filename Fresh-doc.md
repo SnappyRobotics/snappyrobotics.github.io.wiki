@@ -1,6 +1,5 @@
 # Problem Statement
-
-
+To develop a system that can fasten any Automation and Robotic system
 
 # Abstract
 Rapid prototyping has become a mainstream application in major manufacturing industries.There is huge development taking place in rapid prototyping which has allowed it to be extended for regular manufacturing application.
@@ -24,6 +23,8 @@ Rapid Prototyping in Automation and Robotics.
 1.  Should program any hardware.
 1.  Should program the hardware easily and rapidly.
 1.  Should be simple to understand
+1. Should be secured
+
 
  - **Electrical**
 1. The development board should delivers very high CPU and graphic performance with minimum power consumption.
@@ -36,10 +37,7 @@ Rapid Prototyping in Automation and Robotics.
 1. Should expose wide range of high-speed and advanced interfaces 
 1. Should offer high performance and advanced graphic capabilities
 1. Should support multimedia interfaces 
-
-
-
-    
+1. Should be safe to use
 
 # Table of Content
 
