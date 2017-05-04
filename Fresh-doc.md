@@ -1,9 +1,38 @@
-# Declaration
+# Problem Statement
+
+
 
 # Abstract
 Rapid prototyping has become a mainstream application in major manufacturing industries.There is huge development taking place in rapid prototyping which has allowed it to be extended for regular manufacturing application.
 Rapid prototyping in the Automation & Robotics field is still an area of research . Proposed is an innovative method for rapid prototyping (RP) which has found its application in the field of Automation & Robotics. This report explains the idea of implementing (executing) RP in Automation & Robotics with the help of customized software and Development boards which actuates a hardware.
 The core system includes Toradex Carrier board and Apalis T30 IT,The Snappy device is the Central System which as its own developed OS dumped in it,which have capability to interact and establish connection with different protocol devices,and providing a graphical programming language to program the hardware and control field devices.  The Software consists Nodes developed using node Red to configure the sensors, motor drivers etc which will implement Rapid Prototyping in Automation & Robotics.
+
+# Revised Problem statement
+Rapid Prototyping in Automation and Robotics.
+
+# Requirments
+
+ - **Software:**
+1. Should be a tool for wiring together hardware devices, APIs and
+1.  Should Provide online services as part of the Internet of Things.
+1. Should be able provides a browser-based editor that makes it easy to wire together flows using the wide range of 
+    functions.
+1.  Should have many built-in libraries that allows you to save useful functions, templates or flows for re-use.
+1.  Should Run run on all platforms.
+1.  Should provide a browser-based flow editor.
+1.  Should create JavaScript functions
+1.  Should program any hardware.
+1.  Should program the hardware easily and rapidly.
+1.  Should be simple to understand
+
+ - **Electrical**
+1. Should target a wide range of applications
+1. Should expose wide range of high-speed and advanced interfaces 
+1. Should offer high performance and advanced graphic capabilities
+1. Should support multimedia interfaces 
+1. Should be electrically pin compatible
+
+
     
 
 # Table of Content
@@ -28,26 +57,8 @@ The rapid prototyping techniques which are currently available in industries are
 Rapid prototyping has become a mainstream application in major manufacturing industries.The project aims at developing a platform for Rapid Prototyping in Industrial Automation and Robotics.Rapid prototyping finds a wide range in various segments of the market on basis of different kinds of applications. The market has been broadly classified into various categories based on the application developed. Here, the market can be divided into three segments i.e Beginners, Intermediate and Advanced. The objective is to develop a platform for the Intermediate segment.This project is about developing a Rapid Prototyping device that will help you to rapidly prototype any device one wish to, The whole Project is built on a graphical programming platform called Node Red.
 As an application to implement the project Tank bot is built which will prove that system's software side can be rapidly prototyped.
 
-# Requirements.
- - **Electrical**
-1. Should target a wide range of applications
-1. Should expose wide range of high-speed and advanced interfaces 
-1. Should offer high performance and advanced graphic capabilities
-1. Should support multimedia interfaces 
-1. Should be electrically pin compatible
 
- - **Software:**
-1. Should be a tool for wiring together hardware devices, APIs and
-1.  Should Provide online services as part of the Internet of Things.
-1. Should be able provides a browser-based editor that makes it easy to wire together flows using the wide range of 
-  functions.
-1.  Should have many built-in libraries that allows you to save useful functions, templates or flows for re-use.
-1.  Should Run run on all platforms.
-1.  Should provide a browser-based flow editor.
-1.  Should create JavaScript functions
-1.  Should program any hardware.
-1.  Should program the hardware easily and rapidly.
-1.  Should be simple to understand
+
 
 # Morphological
  - Mechanical
