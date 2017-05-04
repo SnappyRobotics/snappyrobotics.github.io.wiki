@@ -26,6 +26,14 @@ Rapid Prototyping in Automation and Robotics.
 1.  Should be simple to understand
 
  - **Electrical**
+1. The development board should delivers very high CPU and graphic performance with minimum power consumption.
+1. It offers a wide range of interfaces from simple GPIOs, industry standard I2C and SPI buses through
+   to high speed USB 2.0 interfaces and high speed PCI Express and SATA. 
+1.
+1.
+1.
+1.
+
 1. Should target a wide range of applications
 1. Should expose wide range of high-speed and advanced interfaces 
 1. Should offer high performance and advanced graphic capabilities
