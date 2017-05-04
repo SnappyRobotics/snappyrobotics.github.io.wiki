@@ -32,16 +32,11 @@ Rapid Prototyping in Automation and Robotics.
 1. Should have good operational frequency
 1. Board should support different Operating System as well as custom OS 
 1. Should be  used in Industries.
-
-
-
-
-
 1. Should target a wide range of applications
 1. Should expose wide range of high-speed and advanced interfaces 
 1. Should offer high performance and advanced graphic capabilities
 1. Should support multimedia interfaces 
-1. Should be electrically pin compatible
+
 
 
     
