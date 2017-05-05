@@ -24,13 +24,6 @@ Rapid Prototyping in Automation and Robotics.
 1.  Should program the hardware easily and rapidly.
 1.  Should be simple to understand
 1. Should be secured
-1. 
-1.
-1.
-1.
-1.
-
-
 
  - **Electrical**
 1. The development board should delivers very high CPU and graphic performance with minimum power consumption.
@@ -44,6 +37,11 @@ Rapid Prototyping in Automation and Robotics.
 1. Should offer high performance and advanced graphic capabilities
 1. Should support multimedia interfaces 
 1. Should be safe to use
+
+# literature survey
+*Building automation system*
+1. _Build automation is the process of automating the creation of a _software_ build and the associated processes including: compiling computer source code into binary code, packaging binary code, and running automated tests. _
+
 
 # Table of Content
 
