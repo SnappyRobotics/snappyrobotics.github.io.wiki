@@ -23,6 +23,7 @@ Rapid Prototyping in Automation and Robotics.
 1.  Should program any hardware.
 1.  Should program the hardware easily and rapidly.
 1.  Should be simple to understand
+1. Accelerate the compile and link processing
 1. Should be secured
 
  - **Electrical**
@@ -40,7 +41,10 @@ Rapid Prototyping in Automation and Robotics.
 
 # literature survey
 *Building automation system*
-1. _Build automation is the process of automating the creation of a _software_ build and the associated processes including: compiling computer source code into binary code, packaging binary code, and running automated tests. _
+1. _Build automation is the process of automating the creation of a software build and the associated processes including: compiling computer source code into binary code, packaging binary code, and running automated tests. _
+
+creation of website and building the associated processes takes a lot of time as it should compile the source code into binary code,packaging binary code and then to run an automated tests
+ 
 
 
 # Table of Content
