@@ -48,6 +48,7 @@ Creation of website and building the associated processes takes a lot of time as
 Rapid prototyping is a technique where one can quickly prototype any system and make a full scale model that can help u visualize a system actually working and working within no time
 
 # Is there a need for Rapid Prototyping in Automation & Robotics
+
 The design of robotic mechanisms is a complex process involving geometric, kinematic,
 dynamic, tolerance and stress analyses. In the design of a real system, the construction of
 a physical prototype is often considered. Indeed, a physical prototype helps the designer
@@ -56,6 +57,7 @@ architecture. However, the design and fabrication of a prototype using tradition
 techniques is rather long, tedious and costly. In this context, the availability of rapid
 prototyping machines can be exploited in order to allow designers of robotic mechanisms
 or other systems to build prototypes rapidly and at a low cost.   
+Whether a robot is needed to prototype a part or a robot is the object being prototype, Rapid Prototyping is the future. The concept of a Rapid Prototyping machine is no longer science fantasy with the next step forward being mass manufacturing using this technology.
  
 
 
