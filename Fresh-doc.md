@@ -49,8 +49,7 @@ Rapid prototyping is a technique where one can quickly prototype any system and 
 
 # Is there a need for Rapid Prototyping in Automation & Robotics
 
-The design of robotic mechanisms is a complex process involving geometric, kinematic,
-dynamic, tolerance and stress analyses. In the design of a real system, the construction of
+Yes, there is a need in Automation & Robotics, The design of robotic mechanisms is a complex process involving geometric, kinematic,dynamic, tolerance and stress analyses. In the design of a real system, the construction of
 a physical prototype is often considered. Indeed, a physical prototype helps the designer
 to identify the fundamental characteristics and the potential pitfalls of the proposed
 architecture. However, the design and fabrication of a prototype using traditional
