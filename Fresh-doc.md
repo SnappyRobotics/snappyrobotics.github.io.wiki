@@ -24,6 +24,12 @@ Rapid Prototyping in Automation and Robotics.
 1.  Should program the hardware easily and rapidly.
 1.  Should be simple to understand
 1. Should be secured
+1. 
+1.
+1.
+1.
+1.
+
 
 
  - **Electrical**
