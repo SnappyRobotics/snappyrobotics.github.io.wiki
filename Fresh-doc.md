@@ -59,7 +59,16 @@ prototyping machines can be exploited in order to allow designers of robotic mec
 or other systems to build prototypes rapidly and at a low cost.   
 Whether a robot is needed to prototype or a mechanism , Rapid Prototyping is the future. The concept of a Rapid Prototyping machine is no longer science fantasy with the next step forward being mass manufacturing using this technology.
 
-Lots of research is going on in how to Fasten the Automation and robotic system.
+## Rapid prototyping techniques.  
+The rapid prototyping techniques which are currently available in industries are:
+- Stereo Lithography(SLA): SLA is based on selective polymerization of a photosensitive resin using ultraviolet light.
+- Fused Deposition Modeling(FDM): FDM technique is based on melting and depositing a thin filament of thermoplastic polymer in a cross-hatching fashion to form each layer of the part.
+- Laminated Object Manufacturing: In LOM process, plastic/paper layers are fused together using heat and pressure, and then cut into the desired shape with a PC-controlled laser/blade. 
+- Selective Laser Sintering(SLS):In SLS process laser beam of high power melts and fuses powdered material spread on a layer.  
+- 3D Printing: It is process used to create a 3D object in which layers of material are formed under control of computer to create an object.
+
+
+Lots of research is going on in how to Fasten the Automation and robotic system and there is a need to work on it and develop new technologies and system.
  
 
 
@@ -73,13 +82,6 @@ Rapid prototyping is a group of techniques used to quickly Prototype a hardware 
  Rapid prototyping helps in Realizing the Concepts before actual hardware is made it also helps in Incorporating the Changes Instantly if there is any requirement of it, It plays a very important role in Saving Cost and Time.
 Customizing system is very easy to incorporate and handle,Minimizing Design Flaws is an advantage with RP
  
-## Rapid prototyping techniques.  
-The rapid prototyping techniques which are currently available in industries are:
-- Stereo Lithography(SLA): SLA is based on selective polymerization of a photosensitive resin using ultraviolet light.
-- Fused Deposition Modeling(FDM): FDM technique is based on melting and depositing a thin filament of thermoplastic polymer in a cross-hatching fashion to form each layer of the part.
-- Laminated Object Manufacturing: In LOM process, plastic/paper layers are fused together using heat and pressure, and then cut into the desired shape with a PC-controlled laser/blade. 
-- Selective Laser Sintering(SLS):In SLS process laser beam of high power melts and fuses powdered material spread on a layer.  
-- 3D Printing: It is process used to create a 3D object in which layers of material are formed under control of computer to create an object.
 
 # About Project
 Rapid prototyping has become a mainstream application in major manufacturing industries.The project aims at developing a platform for Rapid Prototyping in Industrial Automation and Robotics.Rapid prototyping finds a wide range in various segments of the market on basis of different kinds of applications. The market has been broadly classified into various categories based on the application developed. Here, the market can be divided into three segments i.e Beginners, Intermediate and Advanced. The objective is to develop a platform for the Intermediate segment.This project is about developing a Rapid Prototyping device that will help you to rapidly prototype any device one wish to, The whole Project is built on a graphical programming platform called Node Red.
