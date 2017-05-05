@@ -57,7 +57,9 @@ architecture. However, the design and fabrication of a prototype using tradition
 techniques is rather long, tedious and costly. In this context, the availability of rapid
 prototyping machines can be exploited in order to allow designers of robotic mechanisms
 or other systems to build prototypes rapidly and at a low cost.   
-Whether a robot is needed to prototype a part or a robot is the object being prototype, Rapid Prototyping is the future. The concept of a Rapid Prototyping machine is no longer science fantasy with the next step forward being mass manufacturing using this technology.
+Whether a robot is needed to prototype or a mechanism , Rapid Prototyping is the future. The concept of a Rapid Prototyping machine is no longer science fantasy with the next step forward being mass manufacturing using this technology.
+
+Lots of research is going on in how to Fasten the Automation and robotic system.
  
 
 
