@@ -1,5 +1,5 @@
 # Problem Statement
-To develop a system that can fasten any Automation and Robotic system
+To develop a system that can fasten working of any hardware platform working related to Automation and Robotic system
 
 # Abstract
 Rapid prototyping has become a mainstream application in major manufacturing industries.There is huge development taking place in rapid prototyping which has allowed it to be extended for regular manufacturing application.
@@ -9,7 +9,19 @@ The core system includes Toradex Carrier board and Apalis T30 IT,The Snappy devi
 # Revised Problem statement
 Rapid Prototyping in Automation and Robotics.
 
-# Requirments
+# Market segment
+As the Software system is an open source platform their is no Market segment, Our software has potential users.
+1. Educational institutes.
+1. Researchers.
+1. Developers.
+
+
+As the Software system is an open source platform their is no Market segment, Our software has potential users.
+1. Students: Students who are new to programming and want projects to completed in a snap, the software provide them with a platform to do so.
+1. Researchers: Researchers who want their study to fasten up can use the system to setup their basic stuff and concentrate on the main work
+1. Developers: Developers who wish to join hands in improving the software are free to help having some pre-requisites.
+
+# Requirements
 
  - **Software:**
 1. Should be a tool for wiring together hardware devices, APIs and
