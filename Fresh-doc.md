@@ -10,13 +10,13 @@ The core system includes Toradex Carrier board and Apalis T30 IT,The Snappy devi
 Rapid Prototyping in Automation and Robotics.
 
 # Market segment
-As the Software system is an open source platform their is no Market segment, Our software has potential users.
+As the Software system is an open source platform & the Market segment is as follows.
 1. Educational institutes.
 1. Researchers.
 1. Developers.
 
 # Articulation of market segment
-As the Software system is an open source platform their is no Market segment but Our software has potential users.
+As the Software system is an open source platform & the Market segment is as follows.
 In **Educational institutes** Students who are new to programming and want projects to completed in a snap, the software provides them with a platform to do so. **Researchers**  who want their study to fasten up can use the system to setup their basic stuff and concentrate on the main work. **Developers** who wish to join hands in improving the software are free to help having some pre-requisites.
 
 # Requirements
@@ -128,7 +128,41 @@ As an application to implement the project Tank bot is built which will prove th
 # Detailed Design
  
 # Define piece production processes
-Production of the Main Enclosure for the Toradex Apalis T30.
+
+### Production of the **Main Enclosure for the Toradex Apalis T30**.
+All the parts of the Enclosure are manufactured by mainly 2 process.
+1. Laser Cutting.
+1. Bending process.
+
+ The part are as follows for the casing.
+
+All the parts are designed in Solid-works software and the DXF's are created for the purpose of Laser cutting info.
+All the  parts have been produced by the same process of Laser cutting and Bending process
+Material used for the Casing is an Galvanized steel of 1 mm thickness.
+1. Top cover lid
+1. Main sheet with Logo
+1. Side Plates
+1. Stand
+1. Touch screen holder
+
+### Production of the **Ware house Bot.**
+All the parts are designed in Solid-works software and the DXF's are created for the purpose of Laser cutting info.
+All the  parts have been produced by the same process of Laser cutting and Bending process
+
+Material used for the bot is an Cold Rolled Steel.
+
+various parts of the bot are as follows.
+1.
+1.
+1.
+1.
+1.
+1.
+
+
+
+ 
+
 
 
 # Testing plan
