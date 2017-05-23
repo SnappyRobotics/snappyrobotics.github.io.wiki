@@ -152,12 +152,12 @@ All the  parts have been produced by the same process of Laser cutting and Bendi
 Material used for the bot is an Cold Rolled Steel.
 
 various parts of the bot are as follows.
-1.
-1.
-1.
-1.
-1.
-1.
+1. Main top cover of bot
+1.Bottom cover of bot
+1. Side plate: There are 2 such plates on right and left side of the bot which is made up of Aluminium Material, this is mainly to hold the shafts which will be connect to wheels and motor, this is manufactured by Laser cutting to get the profile then Drilling process was taken ahead for the shafts to hold up, later drilling an tapping was done for the Screw.
+1.Ribs: This is the main part as it distributes the strength of the load equally throughout the bot. 
+1.Shafts: Manufactured with the EN8 material, this is manufactured by Lathe machine and surface milling is also done for the key way.
+
 
 
 
