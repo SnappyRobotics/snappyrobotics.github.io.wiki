@@ -15,14 +15,11 @@ As the Software system is an open source platform their is no Market segment, Ou
 1. Researchers.
 1. Developers.
 
-
-As the Software system is an open source platform their is no Market segment, Our software has potential users.
-1. Students: Students who are new to programming and want projects to completed in a snap, the software provide them with a platform to do so.
-1. Researchers: Researchers who want their study to fasten up can use the system to setup their basic stuff and concentrate on the main work
-1. Developers: Developers who wish to join hands in improving the software are free to help having some pre-requisites.
+# Articulation of market segment
+As the Software system is an open source platform their is no Market segment but Our software has potential users.
+In **Educational institutes** Students who are new to programming and want projects to completed in a snap, the software provides them with a platform to do so. **Researchers**  who want their study to fasten up can use the system to setup their basic stuff and concentrate on the main work. **Developers** who wish to join hands in improving the software are free to help having some pre-requisites.
 
 # Requirements
-
  - **Software:**
 1. Should be a tool for wiring together hardware devices, APIs and
 1.  Should Provide online services as part of the Internet of Things.
@@ -129,6 +126,10 @@ As an application to implement the project Tank bot is built which will prove th
 # Pugh Matrix & Design Selected
 
 # Detailed Design
+ 
+# Define piece production processes
+Production of the Main Enclosure for the Toradex Apalis T30.
+
 
 # Testing plan
 
@@ -148,13 +149,3 @@ Each of the nodes defined above can be used in a Node-RED applications.
 Check out the following example of a Node-RED app that " Differential drive example gif/.img"
 
 
-# Results 
-
-# Conclusion
-
-#
-#
-#
-***
-
-***
