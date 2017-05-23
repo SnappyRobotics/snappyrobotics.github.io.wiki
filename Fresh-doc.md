@@ -126,6 +126,26 @@ As an application to implement the project Tank bot is built which will prove th
 # Pugh Matrix & Design Selected
 
 # Detailed Design
+
+# Choose materials  -- Final Bill of materials
+**Mechanical BOM**
+1. Main enclosure: galvanized steel
+1. Warehouse Bot: Cold rolled steel
+1. Screws
+1. Nuts
+1. Wing nuts
+1. Rubber washer
+1. Washers
+1. Pacers
+1. Ball Bearings
+1. Allan screw
+1. Allan key
+1. Shaft
+1. Wheels
+1. Timing belt
+1. Fevi bond adhesive
+
+
  
 # Define piece production processes
 
