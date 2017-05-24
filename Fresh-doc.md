@@ -198,35 +198,25 @@ Setting supply chain constraints
 ## Hardware
 
 1. Asian hardware
-
 Address: Madhavpura, Kamaripeth, New Hubli, Hubali-Dharwad, Karnataka 580020 
 
 1. Oriental Hardware
-
 Address: Chennamma circle, Hubballi 
 
 1. Cauvery Industries
-
 Address: Near Hosur Circle, Christian colony, Kallur Layout, Hubballi, Karnataka 580029
 
 1. JKay Enterprises
-
 Address: Koppikar road, Hubballi.
 
 1. Shree Marketing
-
-Foam
-
-Acrylic Sheet
-
-Glass Film
-
-Vinyl Sheet
-
+* Foam
+* Acrylic Sheet
+* Glass Film
+* Vinyl Sheet
 Address: D.N.Sooji Complex, Opp. Jain Temple, Kanchagar Galli, Hubali-Dharwad, Karnataka 580028
 
 1. Jinendra Metals
-
 Address: Eureka Centre, Koppikar road, Hubballi.
 
 
