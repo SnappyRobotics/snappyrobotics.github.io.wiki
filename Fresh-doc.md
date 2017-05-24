@@ -231,7 +231,7 @@ Address: Eureka Centre, Koppikar road, Hubballi.
 
 
 
-## Electronics
+## Electronics 
 
 1. Prajay Electrotech
 
@@ -338,10 +338,6 @@ Techno Circuit Systems, Pune
 1. http://snskart.in/
 
 1. http://electrosome.com/
-
-1. Rapid prototyping in Industrial Automation and Robotics
-
-1. Page 24/109 Team 1, Automation and Robotics, 2017 batch, B.V.B.C.E.T.
 
 1. http://www.roboticsindia.com/
 
