@@ -172,24 +172,200 @@ design has its own requirements: it is not appropriate for Dialog to suggest whi
 power and which should be ground. Instead, this application note uses examples from the Dialog
 PCB range to illustrate practices that have been found useful.
 
-## 1. **Ground impedance**:The ground plane should have low impedance for all areas of the PCB. This will help with power
+## 1. **Ground impedance**: The ground plane should have low impedance for all areas of the PCB. This will help with power
 control, will improve signal quality and reduce EMI.
 The use of a ground layer and flooding of other layers with multiple vias are good methods to keep
 the impedance low.
 Below are two PCB ground layers as examples of good and bad grounding.
 
-## 1.** PCB layers and shapes**:Dialog products often have a high pin count and therefore multi-layer PCBs are required. It is
+## 1.** PCB layers and shapes**: Dialog products often have a high pin count and therefore multi-layer PCBs are required. It is
 recommended that one of these layers is reserved for ground and one for the main power. For
 example, when considering a six-layer reference board from Dialog, one may typically find that the
 ground plane is Layer 3, and the VDD plane is Layer 4. The recommendation is that these GND and
 VDD planes are adjacent.
 
 
-## 1. **Reference pins**:The reference connections should be kept noise-free, including all reference components connected
+## 1. **Reference pins**: The reference connections should be kept noise-free, including all reference components connected
 to IREF and VREF. These should be placed as close as possible to the PMIC pins that they connect
 to. They should also be placed in a ‘quiet’ area with noisy signals neither routed on the layer below,
 nor too close on the same layer. Where possible, the layouter should have ground on the layer below
-the references.  
+the references. 
+
+# Identify suppliers for key components
+
+Setting supply chain constraints
+
+## Hardware
+
+1. Asian hardware
+
+Address: Madhavpura, Kamaripeth, New Hubli, Hubali-Dharwad, Karnataka 580020
+
+1. Oriental Hardware
+
+Address: Chennamma circle, Hubballi
+
+1. Cauvery Industries
+
+Address: Near Hosur Circle, Christian colony, Kallur Layout, Hubballi, Karnataka 580029
+
+1. JKay Enterprises
+
+Address: Koppikar road, Hubballi.
+
+1. Shree Marketing
+
+Foam
+
+Acrylic Sheet
+
+Glass Film
+
+Vinyl Sheet
+
+Address: D.N.Sooji Complex, Opp. Jain Temple, Kanchagar Galli, Hubali-Dharwad, Karnataka 580028
+
+1. Jinendra Metals
+
+Address: Eureka Centre, Koppikar road, Hubballi.
+
+
+
+## Electronics
+
+1. Prajay Electrotech
+
+Address: U-51, Laxmi Complex, Neeligin Road, Neeligin Road, Hubballi, Karnataka 580029
+
+1. New Gokhale Electronics
+
+Address : Durgad Bail, Hubballi, Karnataka 580028
+
+1. Vishal International
+
+Address: #6, 1st Cross, Near Balepet Circle Kashivishwanatha Temple Street Bangalore, Bengaluru, Karnataka
+
+560053
+
+Phone:093418 77661
+
+1. PC Process Private Limited
+
+Address: V-3 (c), 14th Cross, KSSIDC Industrial Estate,Peenya 2nd Stage, Bengaluru, Karnataka 560058
+
+Phone: 080 2836 2596
+
+
+
+1. TronicsZone Electronic Design & PCB Design
+
+Address: Chiranjeevi Layout, Hebbal Kempapura, Bengaluru, Karnataka
+
+Phone:080 2333 0797
+
+1. S.B.TECHNOLOGIES
+
+Address: #4,9th Main road, J.C.Industrial Estate,, Kanakapura Main Road, Bengaluru, Karnataka 560062
+
+Phone: 080 2666 2994
+
+1. PCB Design Services - Micro CAD Services
+
+Address: #865, 7th Main, 3rd Cross,, Hal 2nd Stage, Indiranagar,, Bengaluru, Karnataka 560008
+
+Phone: 080 2520 2771
+
+1. Chipware Technologies Private Limited
+
+Address: N44, First Floor, 9th B Main Road, LIC Colony, 11th Cross, Jeevan Bima Nagar, Bengaluru, Karnataka
+
+560075
+
+Phone: 080 6569 4350
+
+1. Core Technology
+
+Address: Shop No:3, Doddagoudar Complex, Haliyal Road, Sapthapur, Dharwad, Karnataka, 580001.
+
+## PCB
+
+PCB DESIGN Services I XxiLLENCE Inc., Bengaluru
+
+PC Process Private Limited , Bengaluru
+
+Techno Circuit Systems, Pune
+
+## Colibri boards
+
+* Toradex
+
+* Indiamart
+
+* Tradeindia
+
+* esuppliersindia
+
+## Online vendors:
+
+1. http://nex-robotics.com/
+
+1. https://www.rhydolabz.com/
+
+1. http://www.evelta.com/
+
+1. http://robu.in/
+
+1. http://www.mgsuperlabs.co.in/
+
+1. http://probots.co.in/
+
+1. http://www.mouser.in/
+
+1. http://www.protocentral.com/
+
+1. http://shopping.kitsnspares.com/
+
+1. http://hacktronics.co.in/
+
+1. http://simplelabs.co.in/
+
+1. http://campuscomponent.in/
+
+1. http://www.ventor.co.in/
+
+1. http://fabtolab.com/
+
+1. http://snskart.in/
+
+1. http://electrosome.com/
+
+1. Rapid prototyping in Industrial Automation and Robotics
+
+1. Page 24/109 Team 1, Automation and Robotics, 2017 batch, B.V.B.C.E.T.
+
+1. http://www.roboticsindia.com/
+
+1. http://www.sunrom.com/
+
+1. http://roboindia.com/
+
+1. http://sumeetinstruments.com/
+
+1. http://www.jayconsystems.com/
+
+1. http://entesla.com/
+
+1. http://robokits.co.in/
+
+1. http://electroncomponents.com/
+
+1. http://www.explorelabs.com/
+
+1. http://robomart.com/
+
+1. http://www.tenettech.com/
+
+1. http://www.vishaworld.com/
 
 
 
