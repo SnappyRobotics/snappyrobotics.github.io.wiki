@@ -337,9 +337,23 @@ Address: Shop No:3, Doddagoudar Complex, Haliyal Road, Sapthapur, Dharwad, Karna
 1. http://www.vishaworld.com/
 
 
+# Develop marketing plan
+A marketing plan is a plan that outlines our full marketing strategy for the coming year. It will include who you are marketing to, how you will market to them, and the strategies you will use to connect with customers and attract sales. The goal of the marketing plan is to outline how you will present your products and services to your target market.
 
+1. Develop a very clear and focused insight into why a potential customer would use your business.
+Rapid prototyping has become a mainstream application in major manufacturing industries.There is huge development taking place in rapid prototyping which has allowed it to be extended for regular manufacturing application.
+Rapid prototyping in the Automation & Robotics field is still an area of research . Proposed is an innovative method for rapid prototyping (RP) which has found its application in the field of Automation & Robotics. This report explains the idea of implementing (executing) RP in Automation & Robotics with the help of customized software and Development boards which actuates a hardware.
+All this makes our system a very unique and useful system for our customers to use.
 
+1. Identify your target customers.
+The Lead users of our system are divided into categories.
+Our first Lead user are the Educational institutes where the students use our system to make their projects in minimal amount of time and also mage their projects, our next key users will be the Developers, as our system is an open source for now we invite the developers to improve the system by adding more features and improve the quality of the software system and our final users will be the Researchers, our system will help them to to minimize their system development time 
+as well as their testing time because is already been tested for its working and there is zero error hence the researchers can concentrate on their research topic.
 
+1. Identify competitors that we would be taking their competitors. 
+As our system is about to release and we are targeting the customers in three different sectors i.e in Industries we would be targeting the PLC vendors, in educational institutes, we will be selling our software and overtaking their customers in software feild. 
+
+1. Write down your brand-positioning statement for your target customers.
 
 # Pugh Matrix & Design Selected
 
