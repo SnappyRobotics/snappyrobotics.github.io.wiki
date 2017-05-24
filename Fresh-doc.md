@@ -123,7 +123,81 @@ As an application to implement the project Tank bot is built which will prove th
 |Client-side development|Yeoman|Slush|Assemble|
 |Programming Packages|Node Red|Johnny Five|Blockly|
 
+# Schematic design consideration 
+Circuit design is the elaborate process to make an electronic circuit to satisfy a requirement. It covers simple electronic circuits to elaborate circuits that operate very large electronic systems. Simple circuit design can be done by a person, but complex circuit design requires team work and a systematic approach. The design of circuit depends upon the mind and approach of the designer. Some designers stick on too much theory while most designers are practical since the reader do not want to go deep into the theoretical aspects but wants to know how it is working and what is its purpose.
+
+1. Preparation of Schematics
+
+Circuit schematic is the combination of circuit diagram and schematics. The circuit diagram is the conventional graphical representation to show the working of the circuit while the schematics represent the use of graphic symbols in the diagram. The layout of symbols in the circuit diagram may not resemble the layout of the physical circuit. In the circuit diagram, the symbols are placed in a convenient way for easy identification of its location and working. Simplified standard symbols are used in circuit diagram to represents components. The interconnections in the circuit diagram, does not corresponds to the actual location of the components in the PCB. The circuit diagram explains how the components are connected each other and work together. The main purpose of the circuit diagram is to make PCB and for the trouble shooting or maintenance of the circuit.
+
+**_Image of our schematic _**
+
+2. Selection of components
+
+After creating the diagram, through hand drawing or using software like CAD programme, it is necessary to select the appropriate components. To select the components, current requirement, voltage requirements, output nature etc are to be considered to meet the specific requirements. A well experienced person can select the components easily and can calculate the voltage and current requirements using Ohms law and other mathematical formula. Errors in the selection of components can be corrected during bread board testing.
+
+List of all the components used
+1.
+1.
+1.
+1.
+1.
+
+3. Simulation
+If circuit simulation software is available, it is better to simulate the working of the circuit before breadboard checking. Simulation will show the exact working of the circuit.
+
+ 4. Bread board assembling
+Bread board is the kind of prototype board with electrical connections to place components. All the components including ICs can be easily inserted into the sockets of bread board. The advantage of bread board is that, we can easily remove and replace components if the working is not perfect. Electrical connections can be made using hook up wires.
+
+ 5. Corrections and trouble shooting
+In the bread board testing, sometimes the circuit will not work or shows erratic response. These can be corrected by selecting appropriate components and changing the circuit design. If the circuit is perfect in bread board testing, we can directly go to the construction.
+
+6.Construction of circuit
+Construction requires a PCB and soldering procedure. PCB can be designed using the PCB design software and can be made in copper clad board using the standard PCB making protocol. Etching, Tinning, Drilling, Masking and Legend making are the different stages involved in PCB making.Click links to see PCB making and Soldering technique.
+
+7. Testing and corrections
+Before making many PCBs, it is better to make a Test PCB first to test the working of the circuit. Assemble the PCB as per the circuit diagram and solder them correctly. Power the circuit and test for its performance many times. If the required performance is achieved, you can make multiples of the PCB as per the requirements.
+
+# PCB Layout Design Considerations
+
+PCB layout is a critical part of all switching power supply designs. As there are high switching
+currents and sensitive control signals in close proximity, control of the PCB layout is needed to
+ensure the correct operation of the system.
+It is important to use ground and power planes with high current power management devices. Dialog
+recommends that you use both a ground and main system voltage plane underneath the PMIC. The
+input decoupling can then decouple the planes. As both VDD and GND are planes, inductive
+cancellation will provide a very low impedance path to the IC.
+It is not possible to produce a set of rigid rules for layer construction within a PCB because each
+design has its own requirements: it is not appropriate for Dialog to suggest which plane should be
+power and which should be ground. Instead, this application note uses examples from the Dialog
+PCB range to illustrate practices that have been found useful.
+
+1. **Ground impedance**:The ground plane should have low impedance for all areas of the PCB. This will help with power
+control, will improve signal quality and reduce EMI.
+The use of a ground layer and flooding of other layers with multiple vias are good methods to keep
+the impedance low.
+Below are two PCB ground layers as examples of good and bad grounding.
+
+1.** PCB layers and shapes**:Dialog products often have a high pin count and therefore multi-layer PCBs are required. It is
+recommended that one of these layers is reserved for ground and one for the main power. For
+example, when considering a six-layer reference board from Dialog, one may typically find that the
+ground plane is Layer 3, and the VDD plane is Layer 4. The recommendation is that these GND and
+VDD planes are adjacent.
+
+
+1. **Reference pins**:The reference connections should be kept noise-free, including all reference components connected
+to IREF and VREF. These should be placed as close as possible to the PMIC pins that they connect
+to. They should also be placed in a ‘quiet’ area with noisy signals neither routed on the layer below,
+nor too close on the same layer. Where possible, the layouter should have ground on the layer below
+the references.  
+
+
+
 # Pugh Matrix & Design Selected
+
+
+
+
 
 # Detailed Design
 
