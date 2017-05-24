@@ -172,20 +172,23 @@ design has its own requirements: it is not appropriate for Dialog to suggest whi
 power and which should be ground. Instead, this application note uses examples from the Dialog
 PCB range to illustrate practices that have been found useful.
 
-## 1. **Ground impedance**: The ground plane should have low impedance for all areas of the PCB. This will help with power
+## 1. **Ground impedance**: 
+The ground plane should have low impedance for all areas of the PCB. This will help with power
 control, will improve signal quality and reduce EMI.
 The use of a ground layer and flooding of other layers with multiple vias are good methods to keep
 the impedance low.
 Below are two PCB ground layers as examples of good and bad grounding.
 
-## 1.** PCB layers and shapes**: Dialog products often have a high pin count and therefore multi-layer PCBs are required. It is
+## 1.** PCB layers and shapes**: 
+Dialog products often have a high pin count and therefore multi-layer PCBs are required. It is
 recommended that one of these layers is reserved for ground and one for the main power. For
 example, when considering a six-layer reference board from Dialog, one may typically find that the
 ground plane is Layer 3, and the VDD plane is Layer 4. The recommendation is that these GND and
 VDD planes are adjacent.
 
 
-## 1. **Reference pins**: The reference connections should be kept noise-free, including all reference components connected
+## 1. **Reference pins**: 
+The reference connections should be kept noise-free, including all reference components connected
 to IREF and VREF. These should be placed as close as possible to the PMIC pins that they connect
 to. They should also be placed in a ‘quiet’ area with noisy signals neither routed on the layer below,
 nor too close on the same layer. Where possible, the layouter should have ground on the layer below
@@ -216,7 +219,7 @@ Address: Koppikar road, Hubballi.
 * Vinyl Sheet
 Address: D.N.Sooji Complex, Opp. Jain Temple, Kanchagar Galli, Hubali-Dharwad, Karnataka 580028
 
-1. Jinendra Metals
+1. Jinendra Metals 
 Address: Eureka Centre, Koppikar road, Hubballi.
 
 
@@ -224,66 +227,46 @@ Address: Eureka Centre, Koppikar road, Hubballi.
 ## Electronics 
 
 1. Prajay Electrotech
-
 Address: U-51, Laxmi Complex, Neeligin Road, Neeligin Road, Hubballi, Karnataka 580029
 
 1. New Gokhale Electronics
-
 Address : Durgad Bail, Hubballi, Karnataka 580028
 
 1. Vishal International
-
 Address: #6, 1st Cross, Near Balepet Circle Kashivishwanatha Temple Street Bangalore, Bengaluru, Karnataka
-
 560053
-
 Phone:093418 77661
 
 1. PC Process Private Limited
-
 Address: V-3 (c), 14th Cross, KSSIDC Industrial Estate,Peenya 2nd Stage, Bengaluru, Karnataka 560058
-
 Phone: 080 2836 2596
 
-
-
 1. TronicsZone Electronic Design & PCB Design
-
 Address: Chiranjeevi Layout, Hebbal Kempapura, Bengaluru, Karnataka
-
 Phone:080 2333 0797
 
 1. S.B.TECHNOLOGIES
-
 Address: #4,9th Main road, J.C.Industrial Estate,, Kanakapura Main Road, Bengaluru, Karnataka 560062
-
 Phone: 080 2666 2994
 
 1. PCB Design Services - Micro CAD Services
-
 Address: #865, 7th Main, 3rd Cross,, Hal 2nd Stage, Indiranagar,, Bengaluru, Karnataka 560008
-
 Phone: 080 2520 2771
 
 1. Chipware Technologies Private Limited
-
 Address: N44, First Floor, 9th B Main Road, LIC Colony, 11th Cross, Jeevan Bima Nagar, Bengaluru, Karnataka
-
 560075
-
 Phone: 080 6569 4350
 
 1. Core Technology
-
 Address: Shop No:3, Doddagoudar Complex, Haliyal Road, Sapthapur, Dharwad, Karnataka, 580001.
 
 ## PCB
+* PCB DESIGN Services I XxiLLENCE Inc., Bengaluru
 
-PCB DESIGN Services I XxiLLENCE Inc., Bengaluru
+* PC Process Private Limited , Bengaluru
 
-PC Process Private Limited , Bengaluru
-
-Techno Circuit Systems, Pune
+* Techno Circuit Systems, Pune
 
 ## Colibri boards
 
