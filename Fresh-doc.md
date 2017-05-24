@@ -145,8 +145,21 @@ As an application to implement the project Tank bot is built which will prove th
 1. Timing belt
 1. Fevi bond adhesive
 
+# Estimation of manufacturing costs
+The overall cost of the project is as follows:
 
- 
+1. Electronics:
+2. Mechanical:
+3. Miscellaneous :1234: 
+
+# Identification of lead users
+The Lead users of our system are divided into categories.
+Our first Lead user are the Educational institutes where the students use our system to make their projects in minimal amount of time and also mage their projects, our next key users will be the Developers, as our system is an open source for now we invite the developers to improve the system by adding more features and improve the quality of the software system and our final users will be the Researchers, our system will help them to to minimize their system development time 
+as well as their testing time because is already been tested for its working and there is zero error hence the researchers can concentrate on their research topic.
+
+# Identification of competitive products
+
+  
 # Define piece production processes
 
 ### Production of the **Main Enclosure for the Toradex Apalis T30**.
