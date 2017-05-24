@@ -199,11 +199,11 @@ Setting supply chain constraints
 
 1. Asian hardware
 
-Address: Madhavpura, Kamaripeth, New Hubli, Hubali-Dharwad, Karnataka 580020
+Address: Madhavpura, Kamaripeth, New Hubli, Hubali-Dharwad, Karnataka 580020 
 
 1. Oriental Hardware
 
-Address: Chennamma circle, Hubballi
+Address: Chennamma circle, Hubballi 
 
 1. Cauvery Industries
 
