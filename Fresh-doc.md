@@ -228,6 +228,10 @@ Flash|8GB eMMC (8 Bit)
 
 **Connectivity**
 
+specifications| |
+-----------|----------|
+USB | 2x Host (High Speed),1x OTG (High Speed)
+
 # Production planning
 
 ## Toradex Enclosure
