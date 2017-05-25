@@ -193,8 +193,27 @@ to IREF and VREF. These should be placed as close as possible to the PMIC pins t
 to. They should also be placed in a ‘quiet’ area with noisy signals neither routed on the layer below,
 nor too close on the same layer. Where possible, the layout should have ground on the layer below
 the references. 
+# performance specifications
+## Snappy Device
 
-# Define major subsystems and interfaces
+**Display Features**
+Screen Size: 7”
+LCD Resolution: 800 x 480
+Touch Resolution: 1500 x 900
+Multi Touch: 2 points with min. 15mm separation
+Touch Interface: I2C
+
+**CPU**
+CPU Type ARM Cortex™-A9
+Multicore Quad Core
+CPU Clock Up to 1.4 GHz
+Floating Point Unit VFPv3
+NEON Yes
+L1 Instruction Cache 32KByte per core
+L1 Data Cache 32KByte per core
+L2 Cache 1MByte
+
+
 
 # Production planning
 
@@ -214,11 +233,11 @@ btn | ABS or PLA | 3D Printing
 ## Warehouse Bot
 Components | Material | Manufacturing process
 -----------|----------|----------------------
-cover | Galvanized Steel | Laser cutting and sheet metal bending 
+cover | Cold rolled steel | Laser cutting and sheet metal bending 
 LClamp | Galvanized Steel | Laser cutting and sheet metal bending 
 MotorBase| Galvanized Steel | Laser cutting and sheet metal bending
 Ribs| Galvanized Steel | Laser cutting and sheet metal bending
-SideCover| Galvanized Steel | Laser cutting and sheet metal bending
+SideCover| Cold rolled steel | Laser cutting and sheet metal bending
 EncoderFeedBackGear| ABS or PLA | 3D Printing 
 EncoderDrivingGear | ABS or PLA | 3D Printing 
 bigTimingGear | ABS or PLA | 3D Printing
@@ -227,7 +246,7 @@ Bearing Housing | Acrylic | CNC
 motorShaft | MS | lathe
 IdelShaft | MS | lathe
 
-** NOTE :**
+**NOTE :**
 For sheet metals first operation is Laser cutting followed by sheet metal bending    
  
 # Identify suppliers for key components
