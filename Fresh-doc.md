@@ -196,6 +196,19 @@ the references.
 
 # Define major subsystems and interfaces
 
+# Production planning
+
+## Toradex Enclosure
+Components | Material | Manufacturing process
+-----------|----------|----------------------
+MainSheet    |Galvanized Steel| Laser cutting and sheet metal bending 
+stand|Galvanized Steel| Laser cutting and sheet metal bending
+sideSheet | Galvanized Steel  | Laser cutting and sheet metal bending
+sideSheet2 | Galvanized Steel  | Laser cutting and sheet metal bending
+cover or lid |Galvanized Steel| Laser cutting
+TouchScreen_cover |Galvanized Steel|Laser cutting and sheet metal bending
+LedBtnFrm |ABS or PLA| 3D Printing
+ LcdCover | ABS or PLA | 3D Printing 
 
 # Identify suppliers for key components
 Setting supply chain constraints
