@@ -197,23 +197,36 @@ the references.
 ## Snappy Device
 
 **Display Features**
-Screen Size: 7”
-LCD Resolution: 800 x 480
-Touch Resolution: 1500 x 900
-Multi Touch: 2 points with min. 15mm separation
-Touch Interface: I2C
+
+specifications| | 
+-----------|----------|
+Screen Size| 7”
+LCD Resolution|800 x 480
+Touch Resolution| 1500 x 900
+Multi Touch| 2 points with min 15mm separation
+|Touch Interface| I2C|
 
 **CPU**
-CPU Type ARM Cortex™-A9
-Multicore Quad Core
-CPU Clock Up to 1.4 GHz
-Floating Point Unit VFPv3
-NEON Yes
-L1 Instruction Cache 32KByte per core
-L1 Data Cache 32KByte per core
-L2 Cache 1MByte
 
+specifications| |
+-----------|----------|
+CPU Type|ARM Cortex™-A9 
+Multicore| Quad Core
+CPU Clock|Up to 1.4 GHz
+Floating Point Unit| VFPv3
+NEON|Yes
+L1 Instruction Cache| 32KByte per core
+L1 Data Cache |32KByte per core
+L2 Cache |1MByte
 
+**Memory**
+
+specifications| |
+-----------|----------|
+RAM|2GB DDR3L (32 Bit)
+Flash|8GB eMMC (8 Bit)
+
+**Connectivity**
 
 # Production planning
 
