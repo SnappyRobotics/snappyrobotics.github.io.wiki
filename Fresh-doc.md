@@ -247,7 +247,7 @@ Preinstalled OS|Snappy OS
 
 specifications| |
 -----------|----------|
-Size|82.0 x 45.0 x 6.0 mm
+Size|160 x 102 x 38 mm
 Temperature|0° to 70° C
 Power Dissipation|1.4 - ~6 W
 Minimum Availability|2025
