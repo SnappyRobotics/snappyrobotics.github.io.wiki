@@ -123,6 +123,14 @@ As an application to implement the project Tank bot is built which will prove th
 |Client-side development|Yeoman|Slush|Assemble|
 |Programming Packages|Node Red|Johnny Five|Blockly|
 
+# Packaging Design Considerations 
+
+## Snappy Device
+
+The motherboard of Snappy Device Already comes With Sheet metal protection ,however thick cardboard box is provided to keep the Snappy Device when it is not used.The Sheet metal enclosure protect the board form mechanical damage, exposure to weather and dirt, electromagnetic interference, etc.The Snappy Device also as built in Heat sink and CPU fan which protect form over heating.even though the device as excellent Safety Packaging features,the Aesthetics,Functionality,Cost are not compromised.
+
+## Warehouse Robot
+
 # Schematic design consideration 
 Circuit design is the elaborate process to make an electronic circuit to satisfy a requirement. It covers simple electronic circuits to elaborate circuits that operate very large electronic systems. Simple circuit design can be done by a person, but complex circuit design requires team work and a systematic approach. The design of circuit depends upon the mind and approach of the designer. Some designers stick on too much theory while most designers are practical since the reader do not want to go deep into the theoretical aspects but wants to know how it is working and what is its purpose.
 
