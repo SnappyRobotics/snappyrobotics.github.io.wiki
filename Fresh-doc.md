@@ -212,8 +212,10 @@ LedBtnFrm |ABS or PLA| 3D Printing
 btn | ABS or PLA | 3D Printing 
 
 ## Warehouse Bot
+Components | Material | Manufacturing process
+-----------|----------|----------------------
 cover | Galvanized Steel | Laser cutting and sheet metal bending 
-LClamp| Galvanized Steel | Laser cutting and sheet metal bending 
+LClamp | Galvanized Steel | Laser cutting and sheet metal bending 
 MotorBase| Galvanized Steel | Laser cutting and sheet metal bending
 Ribs| Galvanized Steel | Laser cutting and sheet metal bending
 SideCover| Galvanized Steel | Laser cutting and sheet metal bending
@@ -221,7 +223,9 @@ EncoderFeedBackGear| ABS or PLA | 3D Printing
 EncoderDrivingGear | ABS or PLA | 3D Printing 
 bigTimingGear | ABS or PLA | 3D Printing
 Timingpully | ABS or PLA | 3D Printing 
-
+Bearing Housing | Acrylic | CNC
+motorShaft | MS | lathe
+IdelShaft | MS | lathe
 # Identify suppliers for key components
 Setting supply chain constraints
 ## Hardware
