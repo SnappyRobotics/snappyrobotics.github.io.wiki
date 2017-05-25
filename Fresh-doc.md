@@ -226,6 +226,10 @@ Timingpully | ABS or PLA | 3D Printing
 Bearing Housing | Acrylic | CNC
 motorShaft | MS | lathe
 IdelShaft | MS | lathe
+
+** NOTE :**
+For sheet metals first operation is Laser cutting followed by sheet metal bending    
+ 
 # Identify suppliers for key components
 Setting supply chain constraints
 ## Hardware
