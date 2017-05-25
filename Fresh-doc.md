@@ -353,7 +353,7 @@ as well as their testing time because is already been tested for its working and
 1. Identify competitors that we would be taking their competitors. 
 As our system is about to release and we are targeting the customers in three different sectors i.e in Industries we would be targeting the PLC vendors, in educational institutes, we will be selling our software and overtaking their customers in software field. 
 
-we arebuilding our software o a oensorce 
+we are building our software on a open source platform and we are launching our Beta version initially, so that people can use our system and get used to it, later we will be improving our software with more and more features and we will be charging for our software.
 
 # Pugh Matrix & Design Selected
 
