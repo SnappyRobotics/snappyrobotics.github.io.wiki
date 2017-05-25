@@ -252,6 +252,17 @@ Temperature|0° to 70° C
 Power Dissipation|1.4 - ~6 W
 Minimum Availability|2025
 
+## Warehouse Robot
+
+specifications| |
+-----------|----------|
+Size|685x 466x 99.5mm
+Pay Load| 120kgs
+Weight|15kg
+Drive System|Differential drive
+Ground clearance|25 mm
+Power Run Time| 2 Hours
+
 # Production planning
 
 ## Toradex Enclosure
