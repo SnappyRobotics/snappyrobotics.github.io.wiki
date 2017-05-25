@@ -191,13 +191,14 @@ VDD planes are adjacent.
 The reference connections should be kept noise-free, including all reference components connected
 to IREF and VREF. These should be placed as close as possible to the PMIC pins that they connect
 to. They should also be placed in a ‘quiet’ area with noisy signals neither routed on the layer below,
-nor too close on the same layer. Where possible, the layouter should have ground on the layer below
+nor too close on the same layer. Where possible, the layout should have ground on the layer below
 the references. 
 
+# Define major subsystems and interfaces
+
+
 # Identify suppliers for key components
-
 Setting supply chain constraints
-
 ## Hardware
 
 1. Asian hardware
