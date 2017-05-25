@@ -208,7 +208,19 @@ sideSheet2 | Galvanized Steel  | Laser cutting and sheet metal bending
 cover or lid |Galvanized Steel| Laser cutting
 TouchScreen_cover |Galvanized Steel|Laser cutting and sheet metal bending
 LedBtnFrm |ABS or PLA| 3D Printing
- LcdCover | ABS or PLA | 3D Printing 
+ LcdCover | ABS or PLA | 3D Printing
+btn | ABS or PLA | 3D Printing 
+
+## Warehouse Bot
+cover | Galvanized Steel | Laser cutting and sheet metal bending 
+LClamp| Galvanized Steel | Laser cutting and sheet metal bending 
+MotorBase| Galvanized Steel | Laser cutting and sheet metal bending
+Ribs| Galvanized Steel | Laser cutting and sheet metal bending
+SideCover| Galvanized Steel | Laser cutting and sheet metal bending
+EncoderFeedBackGear| ABS or PLA | 3D Printing 
+EncoderDrivingGear | ABS or PLA | 3D Printing 
+bigTimingGear | ABS or PLA | 3D Printing
+Timingpully | ABS or PLA | 3D Printing 
 
 # Identify suppliers for key components
 Setting supply chain constraints
