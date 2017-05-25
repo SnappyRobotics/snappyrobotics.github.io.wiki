@@ -231,6 +231,22 @@ Flash|8GB eMMC (8 Bit)
 specifications| |
 -----------|----------|
 USB | 2x Host (High Speed),1x OTG (High Speed)
+GPIO| Up to 127
+Ethernet|10/100/1000 Mbit IEEE1588
+
+**Operating System**
+specifications| |
+-----------|----------|
+Windows Embedded Compact 7|Supported
+Windows Embedded Compact 2013|Supported
+Embedded Linux|Supported
+Preinstalled OS|Snappy OS
+
+**Physical**
+
+specifications| |
+-----------|----------|
+
 
 # Production planning
 
