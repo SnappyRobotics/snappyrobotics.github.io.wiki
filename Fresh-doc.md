@@ -235,6 +235,7 @@ GPIO| Up to 127
 Ethernet|10/100/1000 Mbit IEEE1588
 
 **Operating System**
+
 specifications| |
 -----------|----------|
 Windows Embedded Compact 7|Supported
@@ -246,7 +247,10 @@ Preinstalled OS|Snappy OS
 
 specifications| |
 -----------|----------|
-
+Size|82.0 x 45.0 x 6.0 mm
+Temperature|0° to 70° C
+Power Dissipation|1.4 - ~6 W
+Minimum Availability|2025
 
 # Production planning
 
