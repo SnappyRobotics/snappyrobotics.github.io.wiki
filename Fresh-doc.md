@@ -137,11 +137,11 @@ _**Image of our schematic**_
 After creating the diagram, through hand drawing or using software like CAD programme, it is necessary to select the appropriate components. To select the components, current requirement, voltage requirements, output nature etc are to be considered to meet the specific requirements. A well experienced person can select the components easily and can calculate the voltage and current requirements using Ohms law and other mathematical formula. Errors in the selection of components can be corrected during bread board testing.
 
 List of all the components used 
-1. 
-1. 
-1. 
-1. 
-1. 
+1.  
+1.  
+1.  
+1.  
+1.  
 
 ## 3. Simulation
 If circuit simulation software is available, it is better to simulate the working of the circuit before breadboard checking. Simulation will show the exact working of the circuit.
@@ -351,9 +351,9 @@ Our first Lead user are the Educational institutes where the students use our sy
 as well as their testing time because is already been tested for its working and there is zero error hence the researchers can concentrate on their research topic.
 
 1. Identify competitors that we would be taking their competitors. 
-As our system is about to release and we are targeting the customers in three different sectors i.e in Industries we would be targeting the PLC vendors, in educational institutes, we will be selling our software and overtaking their customers in software feild. 
+As our system is about to release and we are targeting the customers in three different sectors i.e in Industries we would be targeting the PLC vendors, in educational institutes, we will be selling our software and overtaking their customers in software field. 
 
-1. Write down your brand-positioning statement for your target customers.
+we arebuilding our software o a oensorce 
 
 # Pugh Matrix & Design Selected
 
