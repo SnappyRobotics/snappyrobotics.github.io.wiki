@@ -851,6 +851,9 @@ prajankya
 - Team management
 - Gpio circuit designing
 - Bot electrical designing
-- Snappy product website 
+- Snappy product website
+
+pradnya vs
+- Velcro stitching 
 
 
