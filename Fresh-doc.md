@@ -757,9 +757,32 @@ various parts of the bot are as follows.
 
 # Testing plan
 
-# Nodes:
+# Software
+###  Travis
+ Travis CI is a hosted, distributed continuous integration service used to build and test software projects hosted at 
+ GitHub. Open source projects may be tested at no charge via travis-ci.org.
+
+### Coveralls
+Coveralls is a web service to help you track your code coverage over time, and ensure that all your new code is fully covered.
+
+### David
+David gets you an overview of your project dependencies, the version you use and the latest available, so you can quickly see what's drifting. Then it's all boiled down into a badge showing the current status, which you can below.
+
 
 ## snappy-logic-nodes
+### Tools used
+- Travis CI
+- COVERALLS
+- david-dm dependency test
+- vulnerabilities
+
+###  Travis 
+![logic 1](https://cloud.githubusercontent.com/assets/21156843/26442786/8ca45646-4153-11e7-886d-62c924f040f6.PNG)
+### Coveralls
+![coveralls](https://cloud.githubusercontent.com/assets/16568687/26498926/5e55c5b2-424e-11e7-8293-4f1a9a805c64.PNG)
+### David
+![dev](https://cloud.githubusercontent.com/assets/16568687/26499108/023adf50-424f-11e7-9050-2b2d67636f84.PNG)
+![dev2](https://cloud.githubusercontent.com/assets/16568687/26499107/0210825a-424f-11e7-994f-2e9084e39025.PNG)
 
 
 Every Node-RED app consists of nodes which are linked together to form the logical flow of your application. The nodes typically fall under input, operation or output.
