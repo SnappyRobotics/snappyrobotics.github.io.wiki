@@ -59,6 +59,11 @@ Creation of website and building the associated processes takes a lot of time as
 
 Rapid prototyping is a technique where one can quickly prototype any system and make a full scale model that can help u visualize a system actually working and working within no time
 
+## Requirement of Rapid prototyping.
+ 
+Rapid prototyping helps in Realizing the Concepts before actual hardware is made it also helps in Incorporating the Changes Instantly if there is any requirement of it, It plays a very important role in Saving Cost and Time.
+Customizing system is very easy to incorporate and handle,Minimizing Design Flaws is an advantage with RP
+
 ## Rapid prototyping techniques.  
 The rapid prototyping techniques which are currently available in industries are:
 - Stereo Lithography(SLA): SLA is based on selective polymerization of a photosensitive resin using ultraviolet light.
@@ -105,12 +110,6 @@ techniques is rather long, tedious and costly. In this context, the availability
 prototyping machines can be exploited in order to allow designers of robotic mechanisms
 or other systems to build prototypes rapidly and at a low cost.   
 Whether a robot is needed to prototype or a mechanism , Rapid Prototyping is the future. The concept of a Rapid Prototyping machine is no longer science fantasy with the next step forward being mass manufacturing using this technology.
-
-## Requirement of Rapid prototyping.
- 
-Rapid prototyping helps in Realizing the Concepts before actual hardware is made it also helps in Incorporating the Changes Instantly if there is any requirement of it, It plays a very important role in Saving Cost and Time.
-Customizing system is very easy to incorporate and handle,Minimizing Design Flaws is an advantage with RP
- 
 
 ## About The Project
 
