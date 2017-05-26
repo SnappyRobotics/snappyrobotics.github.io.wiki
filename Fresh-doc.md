@@ -790,7 +790,7 @@ David gets you an overview of your project dependencies, the version you use and
 ![dev2](https://cloud.githubusercontent.com/assets/16568687/26499107/0210825a-424f-11e7-994f-2e9084e39025.PNG)
 ### Snyk vulnerabilities test
 ![var](https://cloud.githubusercontent.com/assets/16568687/26500428/8a69c112-4253-11e7-8204-3d02ff57207f.PNG)
-![badge](https://cloud.githubusercontent.com/assets/16568687/26500306/0e2a9e0a-4253-11e7-8598-e2091dd53867.png)
+
 
 
 Every Node-RED app consists of nodes which are linked together to form the logical flow of your application. The nodes typically fall under input, operation or output.
