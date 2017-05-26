@@ -103,17 +103,19 @@ As an application to implement the project Tank bot is built which will prove th
 # Morphological
  - Mechanical
 
-|NAME|OPTION 1|OPTION 2|OPTION 3|
-|----|--------|--------|--------|
-|Casing Material|Aluminium|Acrylic|Wood|
-|Heat sink material|Aluminium|Copper|Graphite Foam|
+|NAME|OPTION 1|OPTION 2|OPTION 3|OPTION 4|
+|----|--------|--------|--------|--------|
+|Casing Material|Aluminium|Acrylic|Wood|galvanized steel
+|Fastener|threaded fastener|clips|pins|hook-and-eye closure|
 
  - Electrical   
 
 |NAME|OPTION 1|OPTION 2|OPTION 3|
 |----|--------|--------|--------|
 |Carrier board|Toradex|Advantech MIC-3961|Abaco CPCI-100A|
-|Computer On Module|Apalis T30 IT|SMARC|Rabbit| 
+|Computer On Module|Apalis T30 IT|SMARC|Rabbit|
+|Power Supply|SMPS|lead–acid battery| nickel–cadmium (NiCd)|lithium-ion (Li-ion) cells|
+ 
 
  - Software
 
