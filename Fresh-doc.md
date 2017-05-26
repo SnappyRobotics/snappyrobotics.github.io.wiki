@@ -333,80 +333,132 @@ Power Run Time| 2 Hours
 Refine Industrial design consist of 32 steps,they are
 
 1. **IDEA SKETCH**
+
 Employed at a personal level to quickly externalize thoughts using simple line-work. Also known as Thumbnail, Thinking or Napkin Sketch.
 
 1. **STUDY SKETCH**
+
 Used to investigate appearance, proportion and scale in greater detail than an Idea Sketch. Often supported by the loose application of tone/color.
 
 1. **REFERENTIAL SKETCH**
+
 Used to record images of products, objects, living creatures of any relevant observations for future reference or as a metaphor.
 
 1. **MEMORY SKETCH**
+
 Helps expand thoughts during the design process using mind maps, notes and annotations.
 
 1. **CODED SKETCH**
+
 Informal coded representation that categories information to demonstrate an underlying principle or scheme.
 
 1. **INFORMATION SKETCH**
+
 Quickly and effectively communicates features through the use of annotation and supporting graphics. Also known as Explanatory or Talking Sketch.
 
 1. **SKETCH RENDERING**
+
 Clearly defined proposal produced by controlled sketching and use of color/tone to enhance detail and realism. Also known as First Concept.
 
 1. **PRESCRIPTIVE SKETCH**
+
 Informal sketch for the exploration of technical details such as mechanisms, manufacturing, materials and dimensions.
 
 1. **SCENARIO & STORYBOARD**
+
 Describes interactions between user and product, sometimes in an appropriate context.
 
 1. **LAYOUT RENDERING**
+
 Defines the product, proposals as a third angle orthographic projection with precise line and color.
 
 1. **PRESENTATION RENDERING**
+
 Contains a high level of realism to fully define product appearance as a perspective view. Particularly useful for decision making by non-designers.
 
 1. **DIAGRAM**
+
 Schematic representation of the operating principle of relationship between components. Also knows as a Schematic or Diagrammatic Drawing.
 
 1. **PERSPECTIVE DRAWING**
+
 Descriptive three-quarter view produced using a perspective drawing technique. Created using line only without the application of color or tone.
+
 1. **GEN. ARRANGEMENT DRAWING**
-Exterior view all components using line only and with sufficient detail to produce an Appearance Model if required. Usually drawn in third angle projection.
+
+Exterior view all components using line only and with sufficient detail to produce an Appearance Model if required. 
+
+Usually drawn in third angle projection.
 1. **DETAIL DRAWING**
+
 Contains detail of components for the manufacturing product. Also known as Technical, Production or Construction Drawing.
 1. **TECHNICAL ILLUSTRATION**
+
 Communicates technical detail with a high degree of realism that is sometimes supported with symbols. Includes Exploded views.
+
 1. **SKETCH MODEL**
+
 Informal, relatively low definition 3D model that captures as the key characteristics of form. Also known as a Foam Model for 3D Sketch.
+
 1. ** DESIGN DEVELOPMENT MODEL**
+
 Simple mock-up used to explore and visualize the relationships between components, cavities, interfaces, and structures. Usually produced using CAD.``
+
 1. **FUNCTIONAL MODEL**
+
 Captures the key functional features and underlying operating principles. Has limited or no association with the product's final appearance.
+
 1. **OPERATIONAL MODEL**
+
 Communicates how the product is used with the potential ergonomic evaluation.
+
 1. **APPEARANCE MODEL**
+
 Accurate physical representation of product appearance. Also known as a Block Model as it tends not to contain any working parts.
+
 1. **ASSEMBLY MODEL**
+
 Enables the evaluation and development of the methods and tools required to assemble products components.
+
 1. **PRODUCTION MODEL**
+
 Used to evaluate and develop the location and fit a of individual components and sub-assemblies.
+
 1. **SERVICE MODEL**
+
 Supports the development and demonstration of how a product is services and maintained.
+
 1. **EXPERIMENTAL PROTOTYPE**
+
 Refined prototype that accurately models physical components to enable the collection of performance data for further development.
+
 1. **ALPHA PROTOTYPE**
+
 Bring together key elements of appearance and functions for the first time. Uses of simulates production materials.
+
 1. **BETA PROTOTYPE**
+
 A refined evolution of an Alpha Prototype used to evaluate ongoing design changes in preparation for the final specification of all components.
+
 1. **SYSTEMS PROTOTYPE**
+
 Integrates components specified for the production item without consideration of the appearance. used to evaluate electronic and mechanical performance.
+
 1. **FINAL HARDWARE PROTOTYPE**
+
 Developed from the Systems Prototype as a final representation of the product's functional elements.
+
 1. **OFF-TOOL COMPONENT**
+
 Product using the tooling and materials intended for production to enable the evaluation of material properties and appearance of components.
+
 1. **APPEARANCE PROTOTYPE**
-Highly detailed representation that combines functionality with exact product appearance. Uses or simulates production materials.
+
+Highly detailed representation that combines functionality with exact product appearance. Uses or simulates production 
+materials.
+
 1. **PRE-PRODUCTION PROTOTYPE**
+
 Final prototype produced using production components. Manufactures in small volumes for testing prior to full scale production.
 
 # Production planning
