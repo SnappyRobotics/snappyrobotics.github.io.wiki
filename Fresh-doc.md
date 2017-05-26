@@ -828,3 +828,29 @@ Check out the following example of a Node-RED app that " Differential drive exam
 The Snappy device is the Central System which as its own developed OS dumped in it,which have capability to interact and establish connection with different protocol devices,and providing a graphical programming language to program the hardware and control field devices.  The Software consists Nodes developed using node Red to configure the sensors, motor drivers etc which will implement Rapid Prototyping in Automation & Robotics.
 
 Now hobbyist easily program hardware,it helps them create new projects avoiding necessity of learning new programming language or learning two different programming language for accomplish front end and backed design, programming through snappy application as drastically reduced development time for developers,engineers.Snappy made life easy by providing its features to power the projects you build. 
+
+# References
+## Appendix A: Individual Contributions
+
+Adarsh Belavatagi
+
+- mechanical Designing of enclosure for snappy circuit( Tordex apalis T30). 
+- mechanical Designing of warehouse robot.   
+- Programming snappy logic nodes and snappy io nodes
+- Enclosure assembly
+- Warehouse bot assembly
+
+prajankya
+
+- snappy-gui programming
+- snappy-logic-nodes programming
+- snappy-core programming
+- snappy-io-nodes programming
+- snappy-ros programming
+- snappy-toradex programming
+- Team management
+- Gpio circuit designing
+- Bot electrical designing
+- Snappy product website 
+
+
