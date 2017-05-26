@@ -239,7 +239,22 @@ to IREF and VREF. These should be placed as close as possible to the PMIC pins t
 to. They should also be placed in a ‘quiet’ area with noisy signals neither routed on the layer below,
 nor too close on the same layer. Where possible, the layout should have ground on the layer below
 the references. 
+
+# Software Design Considerations
+1. Each module should be short. A reasonable target is from 10 to 100 executable statements.
+1. Each module should have good internal "cohesion." This refers to the logical integrity of the module's function, meaning that the purpose of the module is well-focused on a specific task.
+1.Each module should be independent of all other modules. When you assemble a complete program from a bunch of modules, one module shouldn't have to know anything about the internal functioning of another. This brings up the idea of module "coupling," which we'll discuss next time.
+1. A module should access the minimum amount of data. A well-defined data interface for each module is required to sew them together into a final program. This idea flies in the face of the "global variables" characteristic of BASIC and some other unstructured languages.
+1. A module's complexity should be minimized. If the behavior of the module is so complex that it requires considerable explanation to comprehend, you might be better off subdividing it into a family of smaller, more understandable modules. Ever notice how much easier it is to understand short paragraphs than long ones, no matter what the subject matter?
+1. Program module's are to be software tested.
+1. Implement coveralls coverage test.
+1. Travis check for build.
+1. Dependency check using David.
+1. license under GNU General Public License 3.o
+
+
 # performance specifications
+
 ## Snappy Device
 
 **Display Features**
