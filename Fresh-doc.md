@@ -788,7 +788,8 @@ David gets you an overview of your project dependencies, the version you use and
 ### David
 ![dev](https://cloud.githubusercontent.com/assets/16568687/26499108/023adf50-424f-11e7-9050-2b2d67636f84.PNG)
 ![dev2](https://cloud.githubusercontent.com/assets/16568687/26499107/0210825a-424f-11e7-994f-2e9084e39025.PNG)
-
+### Snyk vulnerabilities test
+https://snyk.io/test/github/snappyrobotics/snappy-logic-nodes/badge.svg
 
 Every Node-RED app consists of nodes which are linked together to form the logical flow of your application. The nodes typically fall under input, operation or output.
 In reality, you wouldn't have nodes with such generic names as "input" or "output". At Punch Through we have created our own nodes which are specifically designed to communicate with *ROS(Robotic Operating System) & Hardware*.
