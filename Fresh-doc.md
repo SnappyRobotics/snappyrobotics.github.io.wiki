@@ -568,14 +568,13 @@ we are building our software on a open source platform and we are launching our 
 ## Electronics
 |components                       |RS        |
 |---------------------------------|----------|
-|Board Manufacturing cost         | 2000     |
+|Board Manufacturing cost         | 6000     |
 |Assembly cost                    | 1000     |
 |Accessory kit                    | 3000     |
 |GPIO module                      | 1500     |
 |Coating                          |   50     |
 |Components soldering             |  100     |
-|Printing of manuals              |  800/copy|
-|Other expenses                   | 1000     |
+|Other expenses                   | 1800     |
 
 ## Mechanical
 
