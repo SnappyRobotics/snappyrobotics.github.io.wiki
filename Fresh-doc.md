@@ -515,7 +515,7 @@ we are building our software on a open source platform and we are launching our 
 
 **Electrical**
 
-|Part Name|Items|
+|Part Name|Quantity|
 |-----|-----|
 |Toradex Carrier board|1|
 |Apalis T30 IT|1|
