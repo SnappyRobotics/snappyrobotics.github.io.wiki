@@ -823,3 +823,8 @@ Each of the nodes defined above can be used in a Node-RED applications.
 Check out the following example of a Node-RED app that " Differential drive example gif/.img"
 
 
+# Summary and Conclusions
+ 
+The Snappy device is the Central System which as its own developed OS dumped in it,which have capability to interact and establish connection with different protocol devices,and providing a graphical programming language to program the hardware and control field devices.  The Software consists Nodes developed using node Red to configure the sensors, motor drivers etc which will implement Rapid Prototyping in Automation & Robotics.
+
+Now hobbyist easily program hardware,it helps them create new projects avoiding necessity of learning new programming language or learning two different front end and backed programming language, programming through snappy application as drastically reduced development time for developers,engineers.Snappy made life easy by providing its features to power the projects you build. 
