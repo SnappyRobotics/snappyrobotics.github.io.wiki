@@ -508,8 +508,8 @@ we are building our software on a open source platform and we are launching our 
 |Wing nuts|4|
 |10 mm Studs|12|
 |Fuse holder|2|
-|Shaft||
-|Gears||
+|Shaft|10|
+|Gears|4|
 |L-clamp|2|
 |Heat sink fan|1|
 
