@@ -837,8 +837,8 @@ Adarsh Belavatagi
 - mechanical Designing of enclosure for snappy circuit( Tordex apalis T30). 
 - mechanical Designing of warehouse robot.   
 - Programming snappy logic nodes and snappy io nodes
-- Enclosure assembly
-- Warehouse bot assembly
+- helped in Enclosure assembly
+- helped in Warehouse bot assembly
 
 prajankya
 
@@ -852,8 +852,12 @@ prajankya
 - Gpio circuit designing
 - Bot electrical designing
 - Snappy product website
+- helped in Enclosure assembly
+- helped in Warehouse bot assembly
 
 pradnya vs
 - Velcro stitching 
+- helped in Warehouse bot assembly
+
 
 
