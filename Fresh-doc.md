@@ -479,21 +479,41 @@ we are building our software on a open source platform and we are launching our 
 
 # Choose materials  -- Final Bill of materials
 **Mechanical BOM**
-1. Main enclosure: galvanized steel
-1. Warehouse Bot: Cold rolled steel
-1. Screws
-1. Nuts
-1. Wing nuts
-1. Rubber washer
-1. Washers
-1. Pacers
-1. Ball Bearings
-1. Allan screw
-1. Allan key
-1. Shaft
-1. Wheels
-1. Timing belt
-1. Fevi bond adhesive
+
+|Part Name|Quantity|
+|-----|-----|
+|Timing belt|1|
+|Wheels|8|
+|M3 Screw 30mm|8|
+|M3 Screw 10mm|32|
+|M4 Screw 10mm|58|
+|M3 nut|40|
+|Wing nuts|4|
+|10 mm Studs|12|
+|Fuse holder|2|
+|Shaft||
+|Gears||
+|L-clamp|2|
+|Heat sink fan|1|
+
+**Electrical**
+
+|Part Name|Items|
+|-----|-----|
+|Toradex Carrier board|1|
+|Apalis T30 IT|1|
+|Touch Screen|1|
+|Arduino mega|1|
+|Fuse|2|
+|Ultrasonic sensor|2|
+|Switch|1|
+|Relay|1|
+|USB hub|1|
+|Encoders|2|
+|Wifi module|1| 
+
+
+
 
 # Estimation of manufacturing costs
 The overall cost of the project is as follows:
