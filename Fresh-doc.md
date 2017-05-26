@@ -791,6 +791,17 @@ David gets you an overview of your project dependencies, the version you use and
 ### Snyk vulnerabilities test
 ![var](https://cloud.githubusercontent.com/assets/16568687/26500428/8a69c112-4253-11e7-8204-3d02ff57207f.PNG)
 
+## snappy-io-nodes
+###  Travis 
+![tri-io](https://cloud.githubusercontent.com/assets/16568687/26500918/80c93208-4255-11e7-9a2a-486fd6c6ae20.PNG)
+### Coveralls
+![coveralls-io](https://cloud.githubusercontent.com/assets/16568687/26500917/80c7493e-4255-11e7-83e1-edfebc563879.PNG)
+### David
+![dep-io](https://cloud.githubusercontent.com/assets/16568687/26500916/80c7125c-4255-11e7-9a0d-448762c72913.PNG)
+![dep-io2](https://cloud.githubusercontent.com/assets/16568687/26501048/f64d686e-4255-11e7-833b-2338bdb4e856.PNG)
+
+
+
 
 
 Every Node-RED app consists of nodes which are linked together to form the logical flow of your application. The nodes typically fall under input, operation or output.
