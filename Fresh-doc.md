@@ -326,6 +326,7 @@ Power Run Time| 2 Hours
 
 # Approved concept (Preliminary design)
 
+![imageedit_2_3612743884](https://cloud.githubusercontent.com/assets/16568687/26493466/5ff9e482-4237-11e7-86a6-18d1e14162d7.jpg)
 
 # Production planning
 
