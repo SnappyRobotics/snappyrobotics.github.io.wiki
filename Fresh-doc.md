@@ -329,31 +329,45 @@ Power Run Time| 2 Hours
 ![imageedit_2_3612743884](https://cloud.githubusercontent.com/assets/16568687/26493466/5ff9e482-4237-11e7-86a6-18d1e14162d7.jpg)
 
 # Refine Industrial design
+
 Refine Industrial design consist of 32 steps,they are
+
 **1. IDEA SKETCH**
 Employed at a personal level to quickly externalize thoughts using simple line-work. Also known as Thumbnail, Thinking or Napkin Sketch.
+
 **1..STUDY SKETCH**
 Used to investigate appearance, proportion and scale in greater detail than an Idea Sketch. Often supported by the loose application of tone/color.
+
 **1. REFERENTIAL SKETCH**
 Used to record images of products, objects, living creatures of any relevant observations for future reference or as a metaphor.
+
 **1. MEMORY SKETCH**
 Helps expand thoughts during the design process using mind maps, notes and annotations.
+
 **1. CODED SKETCH**
 Informal coded representation that categories information to demonstrate an underlying principle or scheme.
+
 **1. INFORMATION SKETCH**
 Quickly and effectively communicates features through the use of annotation and supporting graphics. Also known as Explanatory or Talking Sketch.
+
 **1. SKETCH RENDERING**
 Clearly defined proposal produced by controlled sketching and use of color/tone to enhance detail and realism. Also known as First Concept.
+
 **1. PRESCRIPTIVE SKETCH**
 Informal sketch for the exploration of technical details such as mechanisms, manufacturing, materials and dimensions.
+
 **1. SCENARIO & STORYBOARD**
 Describes interactions between user and product, sometimes in an appropriate context.
+
 **1. LAYOUT RENDERING**
 Defines the product, proposals as a third angle orthographic projection with precise line and color.
+
 **1. PRESENTATION RENDERING**
 Contains a high level of realism to fully define product appearance as a perspective view. Particularly useful for decision making by non-designers.
+
 **1. DIAGRAM**
 Schematic representation of the operating principle of relationship between components. Also knows as a Schematic or Diagrammatic Drawing.
+
 **1.**
 **1.**
 **1.**
