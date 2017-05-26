@@ -811,9 +811,6 @@ David gets you an overview of your project dependencies, the version you use and
 ### Snyk vulnerabilities test
 ![ros-vul](https://cloud.githubusercontent.com/assets/16568687/26501570/9eb16068-4257-11e7-9b65-752f86e58fbf.PNG)
 
-Every Node-RED app consists of nodes which are linked together to form the logical flow of your application. The nodes typically fall under input, operation or output.
-In reality, you wouldn't have nodes with such generic names as "input" or "output". At Punch Through we have created our own nodes which are specifically designed to communicate with *ROS(Robotic Operating System) & Hardware*.
-
 ## ROS(Robotic Operating System) & Hardware Nodes
 1. Publisher:Detailed info 
 1.  Subscriber :Detailed info
