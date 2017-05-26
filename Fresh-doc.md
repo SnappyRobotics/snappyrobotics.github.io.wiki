@@ -332,15 +332,15 @@ Power Run Time| 2 Hours
 
 Refine Industrial design consist of 32 steps,they are
 
-1. **IDEA SKETCH**
+### **IDEA SKETCH**
 
 Employed at a personal level to quickly externalize thoughts using simple line-work. Also known as Thumbnail, Thinking or Napkin Sketch.
 
-1. **STUDY SKETCH**
+### **STUDY SKETCH**
 
 Used to investigate appearance, proportion and scale in greater detail than an Idea Sketch. Often supported by the loose application of tone/color.
 
-1. **REFERENTIAL SKETCH**
+### **REFERENTIAL SKETCH**
 
 Used to record images of products, objects, living creatures of any relevant observations for future reference or as a metaphor.
 
@@ -387,11 +387,12 @@ Descriptive three-quarter view produced using a perspective drawing technique. C
 1. **GEN. ARRANGEMENT DRAWING**
 
 Exterior view all components using line only and with sufficient detail to produce an Appearance Model if required. 
-
 Usually drawn in third angle projection.
+
 1. **DETAIL DRAWING**
 
 Contains detail of components for the manufacturing product. Also known as Technical, Production or Construction Drawing.
+
 1. **TECHNICAL ILLUSTRATION**
 
 Communicates technical detail with a high degree of realism that is sometimes supported with symbols. Includes Exploded views.
@@ -400,7 +401,7 @@ Communicates technical detail with a high degree of realism that is sometimes su
 
 Informal, relatively low definition 3D model that captures as the key characteristics of form. Also known as a Foam Model for 3D Sketch.
 
-1. ** DESIGN DEVELOPMENT MODEL**
+1. **DESIGN DEVELOPMENT MODEL**
 
 Simple mock-up used to explore and visualize the relationships between components, cavities, interfaces, and structures. Usually produced using CAD.``
 
@@ -408,58 +409,32 @@ Simple mock-up used to explore and visualize the relationships between component
 
 Captures the key functional features and underlying operating principles. Has limited or no association with the product's final appearance.
 
-1. **OPERATIONAL MODEL**
+1. **OPERATIONAL MODEL:**communicates how the product is used with the potential ergonomic evaluation.
 
-Communicates how the product is used with the potential ergonomic evaluation.
+1. **APPEARANCE MODEL:**accurate physical representation of product appearance. Also known as a Block Model as it tends not to contain any working parts.
 
-1. **APPEARANCE MODEL**
+1. **ASSEMBLY MODEL:**enables the evaluation and development of the methods and tools required to assemble products components.
 
-Accurate physical representation of product appearance. Also known as a Block Model as it tends not to contain any working parts.
+1. **PRODUCTION MODEL**used to evaluate and develop the location and fit a of individual components and sub-assemblies.
 
-1. **ASSEMBLY MODEL**
+1. **SERVICE MODEL**supports the development and demonstration of how a product is services and maintained.
 
-Enables the evaluation and development of the methods and tools required to assemble products components.
+1. **EXPERIMENTAL PROTOTYPE**refined prototype that accurately models physical components to enable the collection of performance data for further development.
 
-1. **PRODUCTION MODEL**
+1. **ALPHA PROTOTYPE**bring together key elements of appearance and functions for the first time. Uses of simulates production materials.
 
-Used to evaluate and develop the location and fit a of individual components and sub-assemblies.
+1. **BETA PROTOTYPE**a refined evolution of an Alpha Prototype used to evaluate ongoing design changes in preparation for the final specification of all components.
 
-1. **SERVICE MODEL**
+1. **SYSTEMS PROTOTYPE**integrates components specified for the production item without consideration of the appearance. used to evaluate electronic and mechanical performance.
 
-Supports the development and demonstration of how a product is services and maintained.
+1. **FINAL HARDWARE PROTOTYPE**developed from the Systems Prototype as a final representation of the product's functional elements.
 
-1. **EXPERIMENTAL PROTOTYPE**
+1. **OFF-TOOL COMPONENT**product using the tooling and materials intended for production to enable the evaluation of material properties and appearance of components.
 
-Refined prototype that accurately models physical components to enable the collection of performance data for further development.
-
-1. **ALPHA PROTOTYPE**
-
-Bring together key elements of appearance and functions for the first time. Uses of simulates production materials.
-
-1. **BETA PROTOTYPE**
-
-A refined evolution of an Alpha Prototype used to evaluate ongoing design changes in preparation for the final specification of all components.
-
-1. **SYSTEMS PROTOTYPE**
-
-Integrates components specified for the production item without consideration of the appearance. used to evaluate electronic and mechanical performance.
-
-1. **FINAL HARDWARE PROTOTYPE**
-
-Developed from the Systems Prototype as a final representation of the product's functional elements.
-
-1. **OFF-TOOL COMPONENT**
-
-Product using the tooling and materials intended for production to enable the evaluation of material properties and appearance of components.
-
-1. **APPEARANCE PROTOTYPE**
-
-Highly detailed representation that combines functionality with exact product appearance. Uses or simulates production 
+1. **APPEARANCE PROTOTYPE**highly detailed representation that combines functionality with exact product appearance. Uses or simulates production 
 materials.
 
-1. **PRE-PRODUCTION PROTOTYPE**
-
-Final prototype produced using production components. Manufactures in small volumes for testing prior to full scale production.
+1. **PRE-PRODUCTION PROTOTYPE**final prototype produced using production components. Manufactures in small volumes for testing prior to full scale production.
 
 # Production planning
 
