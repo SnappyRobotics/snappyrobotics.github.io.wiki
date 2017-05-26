@@ -768,16 +768,21 @@ Coveralls is a web service to help you track your code coverage over time, and e
 ### David
 David gets you an overview of your project dependencies, the version you use and the latest available, so you can quickly see what's drifting. Then it's all boiled down into a badge showing the current status, which you can below.
 
+### snyk
+- Automatically test your applications dependencies
+- Fix security risks with upgrades and patches
+- Prevent you from adding vulnerable dependencies
+- Stay alert about new vulnerabilities
 
 ## snappy-logic-nodes
 ### Tools used
 - Travis CI
 - COVERALLS
 - david-dm dependency test
-- vulnerabilities
+- snyk vulnerabilities test
 
 ###  Travis 
-![logic 1](https://cloud.githubusercontent.com/assets/21156843/26442786/8ca45646-4153-11e7-886d-62c924f040f6.PNG)
+![tri](https://cloud.githubusercontent.com/assets/16568687/26499933/d715358e-4251-11e7-80a8-e69f51459428.PNG)
 ### Coveralls
 ![coveralls](https://cloud.githubusercontent.com/assets/16568687/26498926/5e55c5b2-424e-11e7-8293-4f1a9a805c64.PNG)
 ### David
