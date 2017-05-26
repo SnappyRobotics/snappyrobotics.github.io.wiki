@@ -25,16 +25,18 @@ In **Educational institutes** Students who are new to programming and want proje
 1.  Should Provide online services as part of the Internet of Things.
 1. Should be able provides a browser-based editor that makes it easy to wire together flows using the wide range of 
     functions.
-1.  Should have many built-in libraries that allows you to save useful functions, templates or flows for re-use.
-1.  Should Run run on all platforms.
-1.  Should provide a browser-based flow editor.
-1.  Should create JavaScript functions
+1.  A built-in library allows you to save useful functions, templates or flows for re-use
+1.  Need to a cross-platform application.
 1.  Should program any hardware.
 1.  Should program the hardware easily and rapidly.
 1.  Should be simple to understand
 1. Accelerate the compile and link processing
-1. Should be secured
-
+1. robust and secured
+1. program optimization,reduce hardware programming time
+1. Increase efficiency,productivity
+1. graphical programming language
+1. The flows created in Snappy are stored using JSON which can be easily imported and exported for sharing.
+ 
  - **Electrical**
 1. The development board should delivers very high CPU and graphic performance with minimum power consumption.
 1. It  must offers a wide range of interfaces from simple GPIOs, industry standard I2C and SPI buses through
