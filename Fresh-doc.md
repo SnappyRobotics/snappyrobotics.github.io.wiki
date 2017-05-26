@@ -59,17 +59,6 @@ Creation of website and building the associated processes takes a lot of time as
 
 Rapid prototyping is a technique where one can quickly prototype any system and make a full scale model that can help u visualize a system actually working and working within no time
 
-# Is there a need for Rapid Prototyping in Automation & Robotics
-
-Yes, there is a need in Automation & Robotics, The design of robotic mechanisms is a complex process involving geometric, kinematic,dynamic, tolerance and stress analyses. In the design of a real system, the construction of
-a physical prototype is often considered. Indeed, a physical prototype helps the designer
-to identify the fundamental characteristics and the potential pitfalls of the proposed
-architecture. However, the design and fabrication of a prototype using traditional
-techniques is rather long, tedious and costly. In this context, the availability of rapid
-prototyping machines can be exploited in order to allow designers of robotic mechanisms
-or other systems to build prototypes rapidly and at a low cost.   
-Whether a robot is needed to prototype or a mechanism , Rapid Prototyping is the future. The concept of a Rapid Prototyping machine is no longer science fantasy with the next step forward being mass manufacturing using this technology.
-
 ## Rapid prototyping techniques.  
 The rapid prototyping techniques which are currently available in industries are:
 - Stereo Lithography(SLA): SLA is based on selective polymerization of a photosensitive resin using ultraviolet light.
@@ -104,6 +93,17 @@ Even though Automation and Robotics are offen called together but there are diff
 
 ## Rapid prototyping
 Rapid prototyping is a group of techniques used to quickly Prototype a hardware and make it working, rapid prototyping of electrical components is an area of research, many tools and software are available to achieve this.Electronics does not traditionally come under the remit of design engineers – the complexities of electronics design being a step too far for most mechanical or even electrical designers. However, electronics is becoming more accessible. The rise and rise of development boards like Raspberry Pi and Arduino, Toradex originally aimed at students and hobbyists, has resulted in new doors being opened for engineers wanting a fast and effective way of prototyping or building low volume systems.
+
+# Is there a need for Rapid Prototyping in Automation & Robotics
+
+Yes, there is a need in Automation & Robotics, The design of robotic mechanisms is a complex process involving geometric, kinematic,dynamic, tolerance and stress analyses. In the design of a real system, the construction of
+a physical prototype is often considered. Indeed, a physical prototype helps the designer
+to identify the fundamental characteristics and the potential pitfalls of the proposed
+architecture. However, the design and fabrication of a prototype using traditional
+techniques is rather long, tedious and costly. In this context, the availability of rapid
+prototyping machines can be exploited in order to allow designers of robotic mechanisms
+or other systems to build prototypes rapidly and at a low cost.   
+Whether a robot is needed to prototype or a mechanism , Rapid Prototyping is the future. The concept of a Rapid Prototyping machine is no longer science fantasy with the next step forward being mass manufacturing using this technology.
 
 ## Requirement of Rapid prototyping.
  Rapid prototyping helps in Realizing the Concepts before actual hardware is made it also helps in Incorporating the Changes Instantly if there is any requirement of it, It plays a very important role in Saving Cost and Time.
