@@ -85,6 +85,7 @@ Lots of research is going on in how to Fasten the Automation and robotic system 
 
 # Table of Content
 
+
 # Introduction
 
 ## History of Automation and Robotics Project
@@ -95,8 +96,11 @@ Lots of research is going on in how to Fasten the Automation and robotic system 
 
 The field Automation as started way behind two century,when Richard Arkwright invented the first fully automated spinning mill driven by water power, known at the time as the water frame,later many Automated devices and lot of research have taken place.Today Automation is geting integrated with various other disciplines such as Internet of Things,control systms,machine learning many more. The Automation as helped faster manufacturing to meet ever increasing demand,Beter qulatity products,avoid labour sick leave days,productivity,Replacing humans in tasks done in dangerous environments, etc.
 
-Robotics is domain which is most interdisciplinary branch.The world robot was coined by  Czech playwright Karel Capek (pronounced "chop'ek") from the Czech word for forced labor or serf.Karel Capek was awarded with Nobel prize for his works and very influential and prolific as a writer and playwright.There is lot of research taking place foucses on kinematics and dynamics.which resulting in inventions of new robots.  
+Robotics is domain which is most interdisciplinary branch.The world robot was coined by  Czech playwright Karel Capek (pronounced "chop'ek") from the Czech word for forced labor or serf.Karel Capek was awarded with Nobel prize for his works and very influential and prolific as a writer and playwright,however the first industrial modern robots were the Unimates developed by George Devol and Joe Engelberger in the late 50's and early 60's.  There is lot of research taking place foucses on kinematics and dynamics.
 
+## Existing methods for doing Projects
+
+Even though Automation and Robotics are offen called together but there are different approachs involved in applying these concepts.In both the machines are expected to do some task with interacting with environment,offen people are confused with automation and robotics simply robotics is the branch of technology that deals with the design, construction, operation, and application of robots and Automation is the use of largely automatic equipment in a system of manufacturing or other production process.The automation process are robust systems which consist of PLC's,actuators,etc.which accomplished by IEC 61131-3,IEC 1131-3 industrial standards.Where as robotics are accomplishment is based on gravity of problem.The most of the simple problem are accomplished by 8-bit microcontrollers,the problems with little higher gravity are accomplished by 32-bit microprocessors and the problems with more complexity are solved using 64 bit microprocessors.what ever The complexity of the problem be,the use actuator and Sensors are depended on integration with controller.   
 
 ## Rapid prototyping
 Rapid prototyping is a group of techniques used to quickly Prototype a hardware and make it working, rapid prototyping of electrical components is an area of research, many tools and software are available to achieve this.Electronics does not traditionally come under the remit of design engineers – the complexities of electronics design being a step too far for most mechanical or even electrical designers. However, electronics is becoming more accessible. The rise and rise of development boards like Raspberry Pi and Arduino, Toradex originally aimed at students and hobbyists, has resulted in new doors being opened for engineers wanting a fast and effective way of prototyping or building low volume systems.
