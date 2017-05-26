@@ -92,6 +92,7 @@ Robotics is domain which is most interdisciplinary branch.The world robot was co
 Even though Automation and Robotics are offen called together but there are different approachs involved in applying these concepts.In both the machines are expected to do some task with interacting with environment,offen people are confused with automation and robotics simply robotics is the branch of technology that deals with the design, construction, operation, and application of robots and Automation is the use of largely automatic equipment in a system of manufacturing or other production process.The automation process are robust systems which consist of PLC's,actuators,etc.which accomplished by IEC 61131-3,IEC 1131-3 industrial standards.Where as robotics are accomplishment is based on gravity of problem.The most of the simple problem are accomplished by 8-bit microcontrollers,the problems with little higher gravity are accomplished by 32-bit microprocessors and the problems with more complexity are solved using 64 bit microprocessors.what ever The complexity of the problem be,the use actuator and Sensors are depended on integration with controller.   
 
 ## Rapid prototyping
+
 Rapid prototyping is a group of techniques used to quickly Prototype a hardware and make it working, rapid prototyping of electrical components is an area of research, many tools and software are available to achieve this.Electronics does not traditionally come under the remit of design engineers – the complexities of electronics design being a step too far for most mechanical or even electrical designers. However, electronics is becoming more accessible. The rise and rise of development boards like Raspberry Pi and Arduino, Toradex originally aimed at students and hobbyists, has resulted in new doors being opened for engineers wanting a fast and effective way of prototyping or building low volume systems.
 
 ## Is there a need for Rapid Prototyping in Automation & Robotics
@@ -106,12 +107,20 @@ or other systems to build prototypes rapidly and at a low cost.
 Whether a robot is needed to prototype or a mechanism , Rapid Prototyping is the future. The concept of a Rapid Prototyping machine is no longer science fantasy with the next step forward being mass manufacturing using this technology.
 
 ## Requirement of Rapid prototyping.
- Rapid prototyping helps in Realizing the Concepts before actual hardware is made it also helps in Incorporating the Changes Instantly if there is any requirement of it, It plays a very important role in Saving Cost and Time.
+ 
+Rapid prototyping helps in Realizing the Concepts before actual hardware is made it also helps in Incorporating the Changes Instantly if there is any requirement of it, It plays a very important role in Saving Cost and Time.
 Customizing system is very easy to incorporate and handle,Minimizing Design Flaws is an advantage with RP
  
 
-## About Project
-Rapid prototyping has become a mainstream application in major manufacturing industries.The project aims at developing a platform for Rapid Prototyping in Industrial Automation and Robotics.Rapid prototyping finds a wide range in various segments of the market on basis of different kinds of applications. The market has been broadly classified into various categories based on the application developed. Here, the market can be divided into three segments i.e Beginners, Intermediate and Advanced. The objective is to develop a platform for the Intermediate segment.This project is about developing a Rapid Prototyping device that will help you to rapidly prototype any device one wish to, The whole Project is built on a graphical programming platform called Node Red.
+## About The Project
+
+### mechanical design development
+**Rapid prototyping** is a group of techniques used to quickly fabricate a scale model of a physical part or assembly using three-dimensional computer aided design (CAD) data.Construction of the part or assembly is usually done using 3D printing or "additive layer manufacturing" technology.(wikipedia)
+
+### Software development
+**Software prototyping** is the activity of creating prototypes of software applications, i.e., incomplete versions of the software program being developed. It is an activity that can occur in software development and is comparable to prototyping as known from other fields, such as mechanical engineering or manufacturing.(wikipedia)
+
+Rapid prototyping automation and robotics is area of research,the project Snappy brings rapid prototyping for mactronics and Software domain.Rapid prototyping has become a mainstream application in major manufacturing industries.The project aims at developing a platform for Rapid Prototyping in Industrial Automation and Robotics.Rapid prototyping finds a wide range in various segments of the market on basis of different kinds of applications. The market has been broadly classified into various categories based on the application developed. Here, the market can be divided into three segments i.e Beginners, Intermediate and Advanced. The objective is to develop a platform for the Intermediate segment.This project is about developing a Rapid Prototyping device that will help you to rapidly prototype any device one wish to, The whole Project is built on a graphical programming platform called Node Red.
 As an application to implement the project Tank bot is built which will prove that system's software side can be rapidly prototyped.
 
 ## How it is solving problems.
