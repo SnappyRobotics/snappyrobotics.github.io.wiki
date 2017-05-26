@@ -564,11 +564,20 @@ we are building our software on a open source platform and we are launching our 
 
 
 # Estimation of manufacturing costs
-The overall cost of the project is as follows:
 
-1. Electronics:
-2. Mechanical:
-3. Miscellaneous :1234: 
+## Electronics
+|components        |RS       |
+|------------------|---------|
+|Toradex Apalis T30|         |
+|                  |         |
+|                  |         |
+|                  |         |
+|                  |         |
+|                  |         |
+
+## Mechanical
+`
+## Miscellaneous 
 
 # Identification of lead users
 The Lead users of our system are divided into categories.
