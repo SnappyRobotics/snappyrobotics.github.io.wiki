@@ -568,11 +568,8 @@ we are building our software on a open source platform and we are launching our 
 ## Electronics
 |components                       |RS        |
 |---------------------------------|----------|
-|Toradex Apalis T30               |          |
-|Capacitive Multi-Touch Display 7"|16000     |
 |Board Manufacturing cost         | 2000     |
 |Assembly cost                    | 1000     |
-|Ixora carrier board              | 8000     |
 |Accessory kit                    | 3000     |
 |GPIO module                      | 1500     |
 |Coating                          |   50     |
@@ -581,8 +578,18 @@ we are building our software on a open source platform and we are launching our 
 |Other expenses                   | 1000     |
 
 ## Mechanical
-`
-## Miscellaneous 
+
+|components              | RS             |
+|------------------------|----------------|
+|Case material           |  500 (per unit)|
+|Machining Cost          | 2000 (per unit)|
+|Laser cuting            | 2000 (per unit)|
+|Bending                 |  200 (per unit)|
+|3d printing             |    2 (per gram)|
+|Finishing cost          | 2000 (per unit)|
+|Fasteners and other misc|  150 (per unit)|
+|Other expenses          |`6000           |
+
 
 # Identification of lead users
 The Lead users of our system are divided into categories.
