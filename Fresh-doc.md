@@ -324,6 +324,9 @@ Drive System|Differential drive
 Ground clearance|25 mm
 Power Run Time| 2 Hours
 
+# Approved concept (Preliminary design)
+
+
 # Production planning
 
 ## Toradex Enclosure
@@ -566,7 +569,7 @@ we are building our software on a open source platform and we are launching our 
 # Estimation of manufacturing costs
 
 ## Electronics
-|components                       |RS        |
+|components/process               |RS        |
 |---------------------------------|----------|
 |Board Manufacturing cost         | 6000     |
 |Assembly cost                    | 1000     |
@@ -578,7 +581,7 @@ we are building our software on a open source platform and we are launching our 
 
 ## Mechanical
 
-|components              | RS             |
+|components/process      | RS             |
 |------------------------|----------------|
 |Case material           |  500 (per unit)|
 |Machining Cost          | 2000 (per unit)|
@@ -630,15 +633,13 @@ various parts of the bot are as follows.
 1. Shafts: Manufactured with the EN8 material, this is manufactured by Lathe machine and surface milling is also done for the key way.
 
 
-
-
- 
-
-
-
 # Testing plan
 
 # Nodes:
+
+## snappy-logic-nodes
+
+
 Every Node-RED app consists of nodes which are linked together to form the logical flow of your application. The nodes typically fall under input, operation or output.
 In reality, you wouldn't have nodes with such generic names as "input" or "output". At Punch Through we have created our own nodes which are specifically designed to communicate with *ROS(Robotic Operating System) & Hardware*.
 
