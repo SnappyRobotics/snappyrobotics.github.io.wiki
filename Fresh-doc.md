@@ -566,14 +566,19 @@ we are building our software on a open source platform and we are launching our 
 # Estimation of manufacturing costs
 
 ## Electronics
-|components        |RS       |
-|------------------|---------|
-|Toradex Apalis T30|         |
-|                  |         |
-|                  |         |
-|                  |         |
-|                  |         |
-|                  |         |
+|components                       |RS        |
+|---------------------------------|----------|
+|Toradex Apalis T30               |          |
+|Capacitive Multi-Touch Display 7"|16000     |
+|Board Manufacturing cost         | 2000     |
+|Assembly cost                    | 1000     |
+|Ixora carrier board              | 8000     |
+|Accessory kit                    | 3000     |
+|GPIO module                      | 1500     |
+|Coating                          |   50     |
+|Components soldering             |  100     |
+|Printing of manuals              |  800/copy|
+|Other expenses                   | 1000     |
 
 ## Mechanical
 `
