@@ -811,17 +811,6 @@ David gets you an overview of your project dependencies, the version you use and
 ### Snyk vulnerabilities test
 ![ros-vul](https://cloud.githubusercontent.com/assets/16568687/26501570/9eb16068-4257-11e7-9b65-752f86e58fbf.PNG)
 
-## ROS(Robotic Operating System) & Hardware Nodes
-1. Publisher:Detailed info 
-1.  Subscriber :Detailed info
-1. Differential Drive:Detailed info
-1. Quadrature encoder:Detailed info
-1. Differential odometery :  Detailed info
-
-Each of the nodes defined above can be used in a Node-RED applications.
-
-Check out the following example of a Node-RED app that " Differential drive example gif/.img"
-
 
 # Summary and Conclusions
  
