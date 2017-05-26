@@ -94,7 +94,7 @@ Even though Automation and Robotics are offen called together but there are diff
 ## Rapid prototyping
 Rapid prototyping is a group of techniques used to quickly Prototype a hardware and make it working, rapid prototyping of electrical components is an area of research, many tools and software are available to achieve this.Electronics does not traditionally come under the remit of design engineers – the complexities of electronics design being a step too far for most mechanical or even electrical designers. However, electronics is becoming more accessible. The rise and rise of development boards like Raspberry Pi and Arduino, Toradex originally aimed at students and hobbyists, has resulted in new doors being opened for engineers wanting a fast and effective way of prototyping or building low volume systems.
 
-# Is there a need for Rapid Prototyping in Automation & Robotics
+## Is there a need for Rapid Prototyping in Automation & Robotics
 
 Yes, there is a need in Automation & Robotics, The design of robotic mechanisms is a complex process involving geometric, kinematic,dynamic, tolerance and stress analyses. In the design of a real system, the construction of
 a physical prototype is often considered. Indeed, a physical prototype helps the designer
@@ -110,7 +110,7 @@ Whether a robot is needed to prototype or a mechanism , Rapid Prototyping is the
 Customizing system is very easy to incorporate and handle,Minimizing Design Flaws is an advantage with RP
  
 
-# About Project
+## About Project
 Rapid prototyping has become a mainstream application in major manufacturing industries.The project aims at developing a platform for Rapid Prototyping in Industrial Automation and Robotics.Rapid prototyping finds a wide range in various segments of the market on basis of different kinds of applications. The market has been broadly classified into various categories based on the application developed. Here, the market can be divided into three segments i.e Beginners, Intermediate and Advanced. The objective is to develop a platform for the Intermediate segment.This project is about developing a Rapid Prototyping device that will help you to rapidly prototype any device one wish to, The whole Project is built on a graphical programming platform called Node Red.
 As an application to implement the project Tank bot is built which will prove that system's software side can be rapidly prototyped.
 
